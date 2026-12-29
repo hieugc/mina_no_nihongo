@@ -1,0 +1,443 @@
+[
+  {
+    "id": "kaiwa-26",
+    "lessonId": 26,
+    "level": "N4",
+    "titleJp": "ごみは どこに 出したら いいですか",
+    "titleVi": "Nên đổ rác ở đâu thì được ạ?",
+    "audioUrl": "/media/n4/lesson-26/26-4%20Kaiwa.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-026.pdf",
+    "lines": [
+      {
+        "id": "k26-1",
+        "speaker": "管理人 (Quản lý)",
+        "roleVi": "Người quản lý khu nhà",
+        "startSec": 0,
+        "endSec": 6,
+        "jp": [{ "text": "ミラーさん、" }, { "text": "引", "reading": "ひ" }, { "text": "っ" }, { "text": "越", "reading": "こ" }, { "text": "しの" }, { "text": "荷物", "reading": "にもつ" }, { "text": "は" }, { "text": "片", "reading": "かた" }, { "text": "づきましたか。" }],
+        "plainJp": "ミラーさん、引っ越しの荷物は片づきましたか。",
+        "vi": "Anh Miller, đồ đạc chuyển nhà đã dọn gọn chưa?"
+      },
+      {
+        "id": "k26-2",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Cư dân mới",
+        "startSec": 6,
+        "endSec": 14,
+        "jp": [{ "text": "はい、だいたい" }, { "text": "片", "reading": "かた" }, { "text": "づきました。あのう、ごみを" }, { "text": "捨", "reading": "す" }, { "text": "てたいんですが、どこに" }, { "text": "出", "reading": "だ" }, { "text": "したらいいですか。" }],
+        "plainJp": "はい、だいたい片づきました。あのう、ごみを捨てたいんですが、どこに出したらいいですか。",
+        "vi": "Vâng, cơ bản xong rồi ạ. À, tôi muốn vứt rác thì nên mang ra đâu ạ?"
+      },
+      {
+        "id": "k26-3",
+        "speaker": "管理人 (Quản lý)",
+        "roleVi": "Người quản lý khu nhà",
+        "startSec": 14,
+        "endSec": 23,
+        "jp": [{ "text": "燃", "reading": "も" }, { "text": "えるごみは" }, { "text": "月曜日", "reading": "げつようび" }, { "text": "と" }, { "text": "木曜日", "reading": "もくようび" }, { "text": "の" }, { "text": "朝", "reading": "あさ" }, { "text": "出", "reading": "だ" }, { "text": "してください。ごみ" }, { "text": "置", "reading": "お" }, { "text": "き" }, { "text": "場", "reading": "ば" }, { "text": "は" }, { "text": "駐車場", "reading": "ちゅうしゃじょう" }, { "text": "の" }, { "text": "横", "reading": "よこ" }, { "text": "です。" }],
+        "plainJp": "燃えるごみは月曜日と木曜日の朝出してください。ごみ置き場は駐車場の横です。",
+        "vi": "Rác cháy được hãy đổ vào sáng thứ Hai và thứ Năm nhé. Chỗ để rác ở ngay cạnh bãi đỗ xe."
+      },
+      {
+        "id": "k26-4",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Cư dân mới",
+        "startSec": 23,
+        "endSec": 27,
+        "jp": [{ "text": "瓶", "reading": "びん" }, { "text": "や" }, { "text": "缶", "reading": "かん" }, { "text": "はいつですか。" }],
+        "plainJp": "瓶や缶はいつですか。",
+        "vi": "Thế còn chai lọ và lon thì hôm nào ạ?"
+      },
+      {
+        "id": "k26-5",
+        "speaker": "管理人 (Quản lý)",
+        "roleVi": "Người quản lý khu nhà",
+        "startSec": 27,
+        "endSec": 30,
+        "jp": [{ "text": "土曜日", "reading": "どようび" }, { "text": "です。" }],
+        "plainJp": "土曜日です。",
+        "vi": "Thứ Bảy anh nhé."
+      },
+      {
+        "id": "k26-6",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Cư dân mới",
+        "startSec": 30,
+        "endSec": 36,
+        "jp": [{ "text": "わかりました。それから お" }, { "text": "湯", "reading": "ゆ" }, { "text": "が" }, { "text": "出", "reading": "で" }, { "text": "ないんですが……。" }],
+        "plainJp": "わかりました。それからお湯が出ないんですが……。",
+        "vi": "Tôi hiểu rồi. Với lại, nước nóng không chảy ạ..."
+      },
+      {
+        "id": "k26-7",
+        "speaker": "管理人 (Quản lý)",
+        "roleVi": "Người quản lý khu nhà",
+        "startSec": 36,
+        "endSec": 42,
+        "jp": [{ "text": "ガス" }, { "text": "会社", "reading": "がいしゃ" }, { "text": "に" }, { "text": "連絡", "reading": "れんらく" }, { "text": "したら、すぐ" }, { "text": "来", "reading": "き" }, { "text": "てくれますよ。" }],
+        "plainJp": "ガス会社に連絡したら、すぐ来てくれますよ。",
+        "vi": "Anh liên hệ công ty gas là họ sẽ đến ngay đấy."
+      },
+      {
+        "id": "k26-8",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Cư dân mới",
+        "startSec": 42,
+        "endSec": 48,
+        "jp": [{ "text": "すみませんが、" }, { "text": "電話番号", "reading": "でんわばんごう" }, { "text": "を" }, { "text": "教", "reading": "おし" }, { "text": "えていただけませんか。" }],
+        "plainJp": "すみませんが、電話番号を教えていただけませんか。",
+        "vi": "Xin lỗi, bác cho tôi xin số điện thoại được không ạ?"
+      },
+      {
+        "id": "k26-9",
+        "speaker": "管理人 (Quản lý)",
+        "roleVi": "Người quản lý khu nhà",
+        "startSec": 48,
+        "endSec": 51,
+        "jp": [{ "text": "ええ、いいですよ。" }],
+        "plainJp": "ええ、いいですよ。",
+        "vi": "Ừ, được chứ."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "kq26-1",
+        "number": 1,
+        "section": "Nghe hiểu · Bài 26",
+        "lessonId": 26,
+        "prompt": [{ "text": "燃", "reading": "も" }, { "text": "えるごみはいつ" }, { "text": "出", "reading": "だ" }, { "text": "しますか。" }],
+        "promptPlain": "燃えるごみはいつ出しますか。",
+        "promptVi": "Rác cháy được đổ vào khi nào?",
+        "options": [
+          { "id": "A", "text": "月曜日と木曜日の朝" },
+          { "id": "B", "text": "火曜日と金曜日の朝" },
+          { "id": "C", "text": "土曜日の午後" },
+          { "id": "D", "text": "毎日夜" }
+        ],
+        "correctOption": "A",
+        "explanationVi": "Người quản lý dặn: 「燃えるごみは月曜日と木曜日の朝出してください」."
+      },
+      {
+        "id": "kq26-2",
+        "number": 2,
+        "section": "Nghe hiểu · Bài 26",
+        "lessonId": 26,
+        "prompt": [{ "text": "お" }, { "text": "湯", "reading": "ゆ" }, { "text": "が" }, { "text": "出", "reading": "で" }, { "text": "ないとき、どうしたらいいですか。" }],
+        "promptPlain": "お湯が出ないとき、どうしたらいいですか。",
+        "promptVi": "Khi không có nước nóng thì nên làm gì?",
+        "options": [
+          { "id": "A", "text": "駐車場の横に行きます。" },
+          { "id": "B", "text": "市役所に電話します。" },
+          { "id": "C", "text": "ガス会社に連絡します。" },
+          { "id": "D", "text": "管理人の部屋に置きます。" }
+        ],
+        "correctOption": "C",
+        "explanationVi": "Người quản lý trả lời: 「ガス会社に連絡したら、すぐ来てくれますよ」."
+      }
+    ]
+  },
+  {
+    "id": "kaiwa-27",
+    "lessonId": 27,
+    "level": "N4",
+    "titleJp": "何でも 作れるんですね",
+    "titleVi": "Cái gì anh cũng tự làm được nhỉ!",
+    "audioUrl": "/media/n4/lesson-27/27-4%20Kaiwa.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-034.pdf",
+    "lines": [
+      {
+        "id": "k27-1",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Khách đến chơi",
+        "startSec": 0,
+        "endSec": 5,
+        "jp": [{ "text": "明", "reading": "あか" }, { "text": "るくて、いい" }, { "text": "部屋", "reading": "へや" }, { "text": "ですね。" }],
+        "plainJp": "明るくて、いい部屋ですね。",
+        "vi": "Căn phòng sáng sủa và đẹp quá nhỉ."
+      },
+      {
+        "id": "k27-2",
+        "speaker": "鈴木 (Suzuki)",
+        "roleVi": "Chủ nhà",
+        "startSec": 5,
+        "endSec": 11,
+        "jp": [{ "text": "ええ。" }, { "text": "天気", "reading": "てんき" }, { "text": "がいい" }, { "text": "日", "reading": "ひ" }, { "text": "には" }, { "text": "海", "reading": "うみ" }, { "text": "が" }, { "text": "見", "reading": "み" }, { "text": "えるんです。" }],
+        "plainJp": "ええ。天気がいい日には海が見えるんです。",
+        "vi": "Vâng. Vào những ngày đẹp trời còn nhìn thấy cả biển nữa đấy."
+      },
+      {
+        "id": "k27-3",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Khách đến chơi",
+        "startSec": 11,
+        "endSec": 17,
+        "jp": [{ "text": "このテーブルはおもしろいデザインですね。どこで" }, { "text": "買", "reading": "か" }, { "text": "ったんですか。" }],
+        "plainJp": "このテーブルはおもしろいデザインですね。どこで買ったんですか。",
+        "vi": "Cái bàn này thiết kế thú vị ghê. Anh mua ở đâu thế?"
+      },
+      {
+        "id": "k27-4",
+        "speaker": "鈴木 (Suzuki)",
+        "roleVi": "Chủ nhà",
+        "startSec": 17,
+        "endSec": 21,
+        "jp": [{ "text": "これはわたしが" }, { "text": "作", "reading": "つく" }, { "text": "ったんですよ。" }],
+        "plainJp": "これはわたしが作ったんですよ。",
+        "vi": "Cái này là tôi tự đóng đấy."
+      },
+      {
+        "id": "k27-5",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Khách đến chơi",
+        "startSec": 21,
+        "endSec": 24,
+        "jp": [{ "text": "えっ、ほんとうですか。" }],
+        "plainJp": "えっ、ほんとうですか。",
+        "vi": "Ơ, thật không vậy?"
+      },
+      {
+        "id": "k27-6",
+        "speaker": "鈴木 (Suzuki)",
+        "roleVi": "Chủ nhà",
+        "startSec": 24,
+        "endSec": 30,
+        "jp": [{ "text": "ええ。" }, { "text": "趣味", "reading": "しゅみ" }, { "text": "は" }, { "text": "自分", "reading": "じぶん" }, { "text": "で" }, { "text": "家具", "reading": "かぐ" }, { "text": "を" }, { "text": "作", "reading": "つく" }, { "text": "ることなんです。" }],
+        "plainJp": "ええ。趣味は自分で家具を作ることなんです。",
+        "vi": "Ừ. Sở thích của tôi là tự làm đồ nội thất mà."
+      },
+      {
+        "id": "k27-7",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Khách đến chơi",
+        "startSec": 30,
+        "endSec": 36,
+        "jp": [{ "text": "へえ。じゃ、あの" }, { "text": "本棚", "reading": "ほんだな" }, { "text": "も" }, { "text": "作", "reading": "つく" }, { "text": "ったんですか。" }],
+        "plainJp": "へえ。じゃ、あの本棚も作ったんですか。",
+        "vi": "Ồ. Thế cả cái giá sách kia anh cũng tự làm ạ?"
+      },
+      {
+        "id": "k27-8",
+        "speaker": "鈴木 (Suzuki)",
+        "roleVi": "Chủ nhà",
+        "startSec": 36,
+        "endSec": 39,
+        "jp": [{ "text": "ええ。" }],
+        "plainJp": "ええ。",
+        "vi": "Vâng."
+      },
+      {
+        "id": "k27-9",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Khách đến chơi",
+        "startSec": 39,
+        "endSec": 45,
+        "jp": [{ "text": "すごいですね。" }, { "text": "鈴木", "reading": "すずき" }, { "text": "さん、" }, { "text": "何", "reading": "なん" }, { "text": "でも" }, { "text": "作", "reading": "つく" }, { "text": "れるんですね。" }],
+        "plainJp": "すごいですね。鈴木さん、何でも作れるんですね。",
+        "vi": "Giỏi quá! Anh Suzuki cái gì cũng làm được nhỉ."
+      },
+      {
+        "id": "k27-10",
+        "speaker": "鈴木 (Suzuki)",
+        "roleVi": "Chủ nhà",
+        "startSec": 45,
+        "endSec": 52,
+        "jp": [{ "text": "わたしの" }, { "text": "夢", "reading": "ゆめ" }, { "text": "はいつか" }, { "text": "自分", "reading": "じぶん" }, { "text": "で" }, { "text": "家", "reading": "いえ" }, { "text": "を" }, { "text": "建", "reading": "た" }, { "text": "てることなんです。" }],
+        "plainJp": "わたしの夢はいつか自分で家を建てることなんです。",
+        "vi": "Ước mơ của tôi là một ngày nào đó tự mình xây nhà."
+      },
+      {
+        "id": "k27-11",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Khách đến chơi",
+        "startSec": 52,
+        "endSec": 56,
+        "jp": [{ "text": "すばらしい" }, { "text": "夢", "reading": "ゆめ" }, { "text": "ですね。" }],
+        "plainJp": "すばらしい夢ですね。",
+        "vi": "Ước mơ tuyệt vời quá!"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "kq27-1",
+        "number": 1,
+        "section": "Nghe hiểu · Bài 27",
+        "lessonId": 27,
+        "prompt": [{ "text": "天気", "reading": "てんき" }, { "text": "がいい" }, { "text": "日", "reading": "ひ" }, { "text": "に、" }, { "text": "鈴木", "reading": "すずき" }, { "text": "さんの" }, { "text": "部屋", "reading": "へや" }, { "text": "から" }, { "text": "何", "reading": "なに" }, { "text": "が" }, { "text": "見", "reading": "み" }, { "text": "えますか。" }],
+        "promptPlain": "天気がいい日に、鈴木さんの部屋から何が見えますか。",
+        "promptVi": "Vào ngày đẹp trời, từ phòng anh Suzuki nhìn thấy gì?",
+        "options": [
+          { "id": "A", "text": "富士山" },
+          { "id": "B", "text": "海" },
+          { "id": "C", "text": "公園" },
+          { "id": "D", "text": "駅" }
+        ],
+        "correctOption": "B",
+        "explanationVi": "Anh Suzuki nói: 「天気がいい日には海が見えるんです」."
+      },
+      {
+        "id": "kq27-2",
+        "number": 2,
+        "section": "Nghe hiểu · Bài 27",
+        "lessonId": 27,
+        "prompt": [{ "text": "鈴木", "reading": "すずき" }, { "text": "さんの" }, { "text": "夢", "reading": "ゆめ" }, { "text": "は" }, { "text": "何", "reading": "なん" }, { "text": "ですか。" }],
+        "promptPlain": "鈴木さんの夢は何ですか。",
+        "promptVi": "Ước mơ của anh Suzuki là gì?",
+        "options": [
+          { "id": "A", "text": "家具の店を開くこと" },
+          { "id": "B", "text": "外国へ旅行すること" },
+          { "id": "C", "text": "自分で家を建てること" },
+          { "id": "D", "text": "海で泳ぐこと" }
+        ],
+        "correctOption": "C",
+        "explanationVi": "Câu kế cuối: 「わたしの夢はいつか自分で家を建てることなんです」."
+      }
+    ]
+  },
+  {
+    "id": "kaiwa-28",
+    "lessonId": 28,
+    "level": "N4",
+    "titleJp": "出張も 多いし、試験も あるし……",
+    "titleVi": "Vừa hay đi công tác, lại vừa sắp thi...",
+    "audioUrl": "/media/n4/lesson-28/28-4%20Kaiwa.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-042.pdf",
+    "lines": [
+      {
+        "id": "k28-1",
+        "speaker": "小川幸子 (Ogawa)",
+        "roleVi": "Hàng xóm",
+        "startSec": 0,
+        "endSec": 5,
+        "jp": [{ "text": "ミラーさん、ちょっとお" }, { "text": "願", "reading": "ねが" }, { "text": "いがあるんですが。" }],
+        "plainJp": "ミラーさん、ちょっとお願いがあるんですが。",
+        "vi": "Anh Miller ơi, tôi có một việc muốn nhờ một chút."
+      },
+      {
+        "id": "k28-2",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Kỹ sư Mỹ",
+        "startSec": 5,
+        "endSec": 8,
+        "jp": [{ "text": "何", "reading": "なん" }, { "text": "ですか。" }],
+        "plainJp": "何ですか。",
+        "vi": "Có chuyện gì thế ạ?"
+      },
+      {
+        "id": "k28-3",
+        "speaker": "小川幸子 (Ogawa)",
+        "roleVi": "Hàng xóm",
+        "startSec": 8,
+        "endSec": 15,
+        "jp": [{ "text": "実", "reading": "じつ" }, { "text": "は8" }, { "text": "月", "reading": "がつ" }, { "text": "にオーストラリアへホームステイに" }, { "text": "行", "reading": "い" }, { "text": "くんです。" }],
+        "plainJp": "実は8月にオーストラリアへホームステイに行くんです。",
+        "vi": "Thật ra tháng 8 tôi sẽ sang Úc ở nhà dân (homestay)."
+      },
+      {
+        "id": "k28-4",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Kỹ sư Mỹ",
+        "startSec": 15,
+        "endSec": 19,
+        "jp": [{ "text": "ホームステイですか。いいですね。" }],
+        "plainJp": "ホームステイですか。いいですね。",
+        "vi": "Homestay ạ? Hay quá!"
+      },
+      {
+        "id": "k28-5",
+        "speaker": "小川幸子 (Ogawa)",
+        "roleVi": "Hàng xóm",
+        "startSec": 19,
+        "endSec": 31,
+        "jp": [{ "text": "ええ。それで" }, { "text": "今", "reading": "いま" }, { "text": "友達", "reading": "ともだち" }, { "text": "と" }, { "text": "英語", "reading": "えいご" }, { "text": "を" }, { "text": "勉強", "reading": "べんきょう" }, { "text": "しているんですが、なかなか" }, { "text": "上手", "reading": "じょうず" }, { "text": "にならないんです。" }, { "text": "先生", "reading": "せんせい" }, { "text": "もいないし、" }, { "text": "英語", "reading": "えいご" }, { "text": "で" }, { "text": "話", "reading": "はな" }, { "text": "すチャンスもないし……。ミラーさん、" }, { "text": "会話", "reading": "かいわ" }, { "text": "の" }, { "text": "先生", "reading": "せんせい" }, { "text": "になっていただけませんか。" }],
+        "plainJp": "ええ。それで今友達と英語を勉強しているんですが、なかなか上手にならないんです。先生もいないし、英語で話すチャンスもないし……。ミラーさん、会話の先生になっていただけませんか。",
+        "vi": "Vâng. Nên giờ tôi đang học tiếng Anh với bạn nhưng mãi không khá lên. Chẳng có giáo viên mà cũng không có cơ hội nói tiếng Anh... Anh Miller làm thầy dạy hội thoại giúp tôi được không?"
+      },
+      {
+        "id": "k28-6",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Kỹ sư Mỹ",
+        "startSec": 31,
+        "endSec": 37,
+        "jp": [{ "text": "え？" }, { "text": "先生", "reading": "せんせい" }, { "text": "に？うーん、ちょっと" }, { "text": "仕事", "reading": "しごと" }, { "text": "が……。" }],
+        "plainJp": "え？先生に？うーん、ちょっと仕事が……。",
+        "vi": "Ơ? Làm thầy á? Ừm, công việc tôi hơi..."
+      },
+      {
+        "id": "k28-7",
+        "speaker": "小川幸子 (Ogawa)",
+        "roleVi": "Hàng xóm",
+        "startSec": 37,
+        "endSec": 42,
+        "jp": [{ "text": "お" }, { "text": "暇", "reading": "ひま" }, { "text": "なとき、お" }, { "text": "茶", "reading": "ちゃ" }, { "text": "でも" }, { "text": "飲", "reading": "の" }, { "text": "みながら……。" }],
+        "plainJp": "お暇なとき、お茶でも飲みながら……。",
+        "vi": "Khi nào anh rảnh, mình vừa uống trà vừa..."
+      },
+      {
+        "id": "k28-8",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Kỹ sư Mỹ",
+        "startSec": 42,
+        "endSec": 49,
+        "jp": [{ "text": "うーん、" }, { "text": "出張", "reading": "しゅっちょう" }, { "text": "も" }, { "text": "多", "reading": "おお" }, { "text": "いし、もうすぐ" }, { "text": "日本語", "reading": "にほんご" }, { "text": "の" }, { "text": "試験", "reading": "しけん" }, { "text": "もあるし……。" }],
+        "plainJp": "うーん、出張も多いし、もうすぐ日本語の試験もあるし……。",
+        "vi": "Ừm, tôi vừa hay phải đi công tác, lại vừa sắp có kỳ thi tiếng Nhật nữa..."
+      },
+      {
+        "id": "k28-9",
+        "speaker": "小川幸子 (Ogawa)",
+        "roleVi": "Hàng xóm",
+        "startSec": 49,
+        "endSec": 53,
+        "jp": [{ "text": "そうですか。" }],
+        "plainJp": "そうですか。",
+        "vi": "Vậy ạ."
+      },
+      {
+        "id": "k28-10",
+        "speaker": "ミラー (Miller)",
+        "roleVi": "Kỹ sư Mỹ",
+        "startSec": 53,
+        "endSec": 56,
+        "jp": [{ "text": "すみません。" }],
+        "plainJp": "すみません。",
+        "vi": "Xin lỗi chị nhé."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "kq28-1",
+        "number": 1,
+        "section": "Nghe hiểu · Bài 28",
+        "lessonId": 28,
+        "prompt": [{ "text": "小川", "reading": "おがわ" }, { "text": "さんは8" }, { "text": "月", "reading": "がつ" }, { "text": "にどこへ" }, { "text": "行", "reading": "い" }, { "text": "きますか。" }],
+        "promptPlain": "小川さんは8月にどこへ行きますか。",
+        "promptVi": "Tháng 8 cô Ogawa đi đâu?",
+        "options": [
+          { "id": "A", "text": "アメリカ" },
+          { "id": "B", "text": "イギリス" },
+          { "id": "C", "text": "オーストラリア" },
+          { "id": "D", "text": "大阪" }
+        ],
+        "correctOption": "C",
+        "explanationVi": "Cô Ogawa nói: 「実は8月にオーストラリアへホームステイに行くんです」."
+      },
+      {
+        "id": "kq28-2",
+        "number": 2,
+        "section": "Nghe hiểu · Bài 28",
+        "lessonId": 28,
+        "prompt": [{ "text": "どうしてミラーさんは" }, { "text": "先生", "reading": "せんせい" }, { "text": "になれませんか。" }],
+        "promptPlain": "どうしてミラーさんは先生になれませんか。",
+        "promptVi": "Tại sao anh Miller từ chối làm thầy dạy tiếng Anh?",
+        "options": [
+          { "id": "A", "text": "出張も多いし、日本語の試験もあるからです。" },
+          { "id": "B", "text": "英語が話せないからです。" },
+          { "id": "C", "text": "お茶が嫌いだからです。" },
+          { "id": "D", "text": "引っ越しをするからです。" }
+        ],
+        "correctOption": "A",
+        "explanationVi": "Anh Miller trả lời: 「出張も多いし、もうすぐ日本語の試験もあるし……」."
+      }
+    ]
+  }
+]

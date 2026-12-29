@@ -2,6 +2,13 @@ import { useState } from 'react';
 import { ChevronRight, Play, RotateCcw, Volume2 } from 'lucide-react';
 import { useAppPreferences } from '../../app/providers/AppPreferencesProvider';
 import { useAudioPlayer } from '../../app/providers/AudioProvider';
+import {
+  getSeededExercises,
+  getSeededKanji,
+  SEEDED_EXERCISES,
+  SEEDED_KANJI,
+  SEEDED_LESSON_IDS,
+} from '../../shared/data/seedLoader';
 import { QuizOptionButton } from '../../shared/ui/QuizOptionButton';
 import { RubyText } from '../../shared/ui/RubyText';
 import { SectionCard } from '../../shared/ui/SectionCard';
@@ -9,14 +16,43 @@ import { HYOUJUN_EXERCISES, KANJI_N4_LIST } from './data/exercises';
 
 export function ExercisesKanjiPage() {
   const { showFurigana } = useAppPreferences();
+  const [lessonFilter, setLessonFilter] = useState<'all' | number>('all');
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>({});
   const [activeKanjiIdx, setActiveKanjiIdx] = useState(0);
-  const [strokeStep, setStrokeStep] = useState(KANJI_N4_LIST[0].strokePaths.length);
+
+  const exercises =
+    lessonFilter === 'all'
+      ? SEEDED_EXERCISES.length > 0
+        ? SEEDED_EXERCISES
+        : HYOUJUN_EXERCISES
+      : getSeededExercises(lessonFilter).length > 0
+      ? getSeededExercises(lessonFilter)
+      : HYOUJUN_EXERCISES;
+
+  const kanjiList =
+    lessonFilter === 'all'
+      ? SEEDED_KANJI.length > 0
+        ? SEEDED_KANJI
+        : KANJI_N4_LIST
+      : getSeededKanji(lessonFilter).length > 0
+      ? getSeededKanji(lessonFilter)
+      : KANJI_N4_LIST;
+
+  const safeKanjiIdx = Math.min(activeKanjiIdx, kanjiList.length - 1);
+  const kanji = kanjiList[safeKanjiIdx];
+  const [strokeStep, setStrokeStep] = useState(kanji.strokePaths.length);
 
   const audio = useAudioPlayer();
-  const kanji = KANJI_N4_LIST[activeKanjiIdx];
-  const correctCount = HYOUJUN_EXERCISES.filter((q) => selectedAnswers[q.id] === q.correctOption).length;
-  const answeredCount = Object.keys(selectedAnswers).length;
+  const correctCount = exercises.filter((q) => selectedAnswers[q.id] === q.correctOption).length;
+  const answeredCount = exercises.filter((q) => Boolean(selectedAnswers[q.id])).length;
+
+  const handleFilterChange = (next: 'all' | number) => {
+    setLessonFilter(next);
+    setActiveKanjiIdx(0);
+    const nextKanjiList = next === 'all' ? SEEDED_KANJI : getSeededKanji(next);
+    const first = nextKanjiList[0] ?? KANJI_N4_LIST[0];
+    setStrokeStep(first.strokePaths.length);
+  };
 
   return (
     <div className="grid grid-cols-1 gap-8 xl:grid-cols-12">
@@ -28,12 +64,12 @@ export function ExercisesKanjiPage() {
                 Hyoujun Mondaishuu · 標準問題集
               </p>
               <h1 className="mt-1 text-xl font-bold tracking-tight text-[var(--text-primary)]">
-                Bài tập trắc nghiệm Bài 26
+                Bài tập trắc nghiệm {lessonFilter === 'all' ? 'Bài 26–28' : `Bài ${lessonFilter}`}
               </h1>
             </div>
             <div className="flex items-center gap-3">
               <span className="font-mono text-sm font-semibold tabular-nums text-[var(--text-primary)]">
-                {correctCount}/{HYOUJUN_EXERCISES.length} đúng
+                {correctCount}/{exercises.length} đúng
               </span>
               {answeredCount > 0 && (
                 <button
@@ -46,17 +82,43 @@ export function ExercisesKanjiPage() {
               )}
             </div>
           </div>
+
+          <div className="mt-4 flex flex-wrap gap-2 border-t border-[var(--border-hairline)] pt-3">
+            <button
+              onClick={() => handleFilterChange('all')}
+              className={`rounded-lg border px-3 py-1 text-xs font-semibold transition-colors ${
+                lessonFilter === 'all'
+                  ? 'border-[#AD0A25] bg-[#AD0A25] text-white'
+                  : 'border-[var(--border-hairline)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+              }`}
+            >
+              Tất cả ({SEEDED_EXERCISES.length})
+            </button>
+            {SEEDED_LESSON_IDS.map((id) => (
+              <button
+                key={id}
+                onClick={() => handleFilterChange(id)}
+                className={`rounded-lg border px-3 py-1 text-xs font-semibold transition-colors ${
+                  lessonFilter === id
+                    ? 'border-[#AD0A25] bg-[#AD0A25] text-white'
+                    : 'border-[var(--border-hairline)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                Bài {id}
+              </button>
+            ))}
+          </div>
         </SectionCard>
 
         <div className="flex flex-col gap-4">
-          {HYOUJUN_EXERCISES.map((q) => {
+          {exercises.map((q) => {
             const chosen = selectedAnswers[q.id];
             const isCorrect = chosen === q.correctOption;
             return (
               <SectionCard key={q.id} className="p-6">
                 <div className="flex items-baseline justify-between gap-3">
                   <span className="font-mono text-xs font-semibold tabular-nums text-[var(--text-muted)]">
-                    Câu {q.number}
+                    {q.section} · Câu {q.number}
                   </span>
                   <span className="text-xs text-[var(--text-muted)]">{q.promptVi}</span>
                 </div>
@@ -100,23 +162,23 @@ export function ExercisesKanjiPage() {
 
       <aside className="flex flex-col gap-5 xl:col-span-5">
         <SectionCard className="p-6">
-          <div className="flex items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <p className="text-xs font-semibold text-[#AD0A25] dark:text-[#F49AA9]">
-                Sách Kanji N4 · Hướng dẫn nét viết
+                Kanji N4 · Hướng dẫn nét viết
               </p>
               <h2 className="mt-0.5 text-lg font-bold text-[var(--text-primary)]">Thứ tự nét & âm Hán-Việt</h2>
             </div>
-            <div className="flex gap-1 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)] p-1">
-              {KANJI_N4_LIST.map((item, idx) => (
+            <div className="flex flex-wrap gap-1 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)] p-1">
+              {kanjiList.map((item, idx) => (
                 <button
                   key={item.id}
                   onClick={() => {
                     setActiveKanjiIdx(idx);
-                    setStrokeStep(KANJI_N4_LIST[idx].strokePaths.length);
+                    setStrokeStep(kanjiList[idx].strokePaths.length);
                   }}
                   className={`h-8 w-8 rounded-md text-sm font-bold transition-colors ${
-                    idx === activeKanjiIdx
+                    idx === safeKanjiIdx
                       ? 'bg-[var(--bg-elevated)] text-[#AD0A25] shadow-sm dark:text-[#F49AA9]'
                       : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
                   }`}

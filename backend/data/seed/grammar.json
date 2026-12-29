@@ -1,0 +1,255 @@
+[
+  {
+    "id": "g26-1",
+    "lessonId": 26,
+    "pattern": "〜んです",
+    "titleVi": "Giải thích lý do, hoàn cảnh hoặc nhấn mạnh thông tin",
+    "structure": "Thể thông thường (Danh từ / Tính từ な + な) + んです",
+    "explanationVi": "Dùng để nêu lý do, giải thích tình huống người nói vừa nhận thấy (「〜んですか」), hoặc trả lời câu hỏi 「どうして〜んですか」 một cách tự nhiên.",
+    "noteVi": "Trong văn nói lịch sự dùng 「〜んです」, trong văn viết dùng 「〜のです」. Với danh từ và tính từ đuôi な ở hiện tại khẳng định phải thêm 「な」 (ví dụ: 旅行なんです、好きなんです).",
+    "mediaUrl": "/media/n4/lesson-26/26-2%20Bunkei.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-025.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "あしたから" }, { "text": "旅行", "reading": "りょこう" }, { "text": "なんです。" }],
+        "plain": "あしたから旅行なんです。",
+        "vi": "Từ ngày mai tôi đi du lịch đó."
+      },
+      {
+        "jp": [{ "text": "どうして" }, { "text": "遅", "reading": "おく" }, { "text": "れたんですか。― バスが" }, { "text": "来", "reading": "こ" }, { "text": "なかったんです。" }],
+        "plain": "どうして遅れたんですか。― バスが来なかったんです。",
+        "vi": "Sao anh đến muộn vậy? — Vì xe buýt không đến ạ."
+      },
+      {
+        "jp": [{ "text": "渡辺", "reading": "わたなべ" }, { "text": "さんは" }, { "text": "時々", "reading": "ときどき" }, { "text": "大阪弁", "reading": "おおさかべん" }, { "text": "を" }, { "text": "使", "reading": "つか" }, { "text": "いますね。" }, { "text": "大阪", "reading": "おおさか" }, { "text": "に" }, { "text": "住", "reading": "す" }, { "text": "んでいたんですか。" }],
+        "plain": "渡辺さんは時々大阪弁を使いますね。大阪に住んでいたんですか。",
+        "vi": "Anh Watanabe thỉnh thoảng nói giọng Osaka nhỉ. Trước đây anh sống ở Osaka à?"
+      }
+    ]
+  },
+  {
+    "id": "g26-2",
+    "lessonId": 26,
+    "pattern": "〜んですが、V-て いただけませんか",
+    "titleVi": "Mở đầu bằng hoàn cảnh và nhờ vả lịch sự",
+    "structure": "Mệnh đề giải thích + んですが、V-て いただけませんか",
+    "explanationVi": "Dùng khi nhờ ai đó làm giúp việc gì một cách rất lịch sự, nhẹ nhàng hơn nhiều so với 「〜てください」.",
+    "noteVi": "Phần 「〜んですが」 giúp người nghe hiểu rõ bối cảnh trước khi đưa ra lời nhờ.",
+    "mediaUrl": "/media/n4/lesson-26/26-3%20Reibun.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-025.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "生", "reading": "い" }, { "text": "け" }, { "text": "花", "reading": "ばな" }, { "text": "を" }, { "text": "習", "reading": "なら" }, { "text": "いたいんですが、いい" }, { "text": "先生", "reading": "せんせい" }, { "text": "を" }, { "text": "紹介", "reading": "しょうかい" }, { "text": "していただけませんか。" }],
+        "plain": "生け花を習いたいんですが、いい先生を紹介していただけませんか。",
+        "vi": "Tôi muốn học cắm hoa, anh/chị có thể giới thiệu cho tôi một giáo viên giỏi được không ạ?"
+      },
+      {
+        "jp": [{ "text": "日本語", "reading": "にほんご" }, { "text": "でレポートを" }, { "text": "書", "reading": "か" }, { "text": "いたんですが、ちょっと" }, { "text": "見", "reading": "み" }, { "text": "ていただけませんか。" }],
+        "plain": "日本語でレポートを書いたんですが、ちょっと見ていただけませんか。",
+        "vi": "Tôi đã viết báo cáo bằng tiếng Nhật, anh/chị xem giúp tôi một chút được không?"
+      }
+    ]
+  },
+  {
+    "id": "g26-3",
+    "lessonId": 26,
+    "pattern": "〜んですが、[疑問詞] V-たら いいですか",
+    "titleVi": "Xin lời khuyên hoặc hỏi cách xử lý",
+    "structure": "Hoàn cảnh + んですが、どこで / いつ / どう + V-たら いいですか",
+    "explanationVi": "Biểu thị việc người nói đang băn khoăn và muốn xin gợi ý, hướng dẫn cụ thể từ đối phương.",
+    "noteVi": "Thường đáp lại bằng 「〜たらいいですよ」 hoặc 「〜たらいと思いますよ」.",
+    "mediaUrl": "/media/n4/choukai-26/04%20A-4.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-025.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "国会議事堂", "reading": "こっかいぎじどう" }, { "text": "を" }, { "text": "見学", "reading": "けんがく" }, { "text": "したいんですが、どうしたらいいですか。" }],
+        "plain": "国会議事堂を見学したいんですが、どうしたらいいですか。",
+        "vi": "Tôi muốn tham quan Tòa nhà Quốc hội, tôi nên làm thế nào thì tốt ạ?"
+      },
+      {
+        "jp": [{ "text": "ごみの" }, { "text": "日", "reading": "ひ" }, { "text": "を" }, { "text": "知", "reading": "し" }, { "text": "りたいんですが、どうしたらいいですか。" }],
+        "plain": "ごみの日を知りたいんですが、どうしたらいいですか。",
+        "vi": "Tôi muốn biết ngày đổ rác, tôi nên làm thế nào thì được ạ?"
+      }
+    ]
+  },
+  {
+    "id": "g27-1",
+    "lessonId": 27,
+    "pattern": "可能動詞（〜が V-可能形）",
+    "titleVi": "Động từ thể khả năng diễn đạt năng lực / điều kiện",
+    "structure": "Nhóm I: đuôi i → e + ます | Nhóm II: bỏ ます + られます | きます → こられます | します → できます",
+    "explanationVi": "Diễn đạt năng lực làm việc gì hoặc khả năng thực hiện trong một hoàn cảnh nhất định. Trợ từ 「を」 thường đổi thành 「が」.",
+    "noteVi": "Trong sách trang 12 liệt kê rõ: うたいます→うたえます、およぎます→およげます、よみます→よめます、しらべます→しらべられます、きます→こられます.",
+    "mediaUrl": "/media/n4/lesson-27/27-2%20Bunkei.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-033.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "わたしは" }, { "text": "日本語", "reading": "にほんご" }, { "text": "が" }, { "text": "少", "reading": "すこ" }, { "text": "し" }, { "text": "話", "reading": "はな" }, { "text": "せます。" }],
+        "plain": "わたしは日本語が少し話せます。",
+        "vi": "Tôi có thể nói một chút tiếng Nhật."
+      },
+      {
+        "jp": [{ "text": "日本語", "reading": "にほんご" }, { "text": "の" }, { "text": "新聞", "reading": "しんぶん" }, { "text": "が" }, { "text": "読", "reading": "よ" }, { "text": "めますか。― いいえ、" }, { "text": "読", "reading": "よ" }, { "text": "めません。" }],
+        "plain": "日本語の新聞が読めますか。― いいえ、読めません。",
+        "vi": "Bạn đọc được báo tiếng Nhật không? — Không, tôi không đọc được."
+      }
+    ]
+  },
+  {
+    "id": "g27-2",
+    "lessonId": 27,
+    "pattern": "N が 見えます / 聞こえます",
+    "titleVi": "Tự nhiên nhìn thấy / nghe thấy",
+    "structure": "Địa điểm から + N が 見えます / 聞こえます",
+    "explanationVi": "Biểu thị hình ảnh hoặc âm thanh tự nhiên lọt vào mắt/tai không cần chủ đích cố gắng (khác với 見られます / 聞けます diễn tả điều kiện có thể chủ động xem/nghe).",
+    "noteVi": "Không dùng 「見られます」 khi chỉ khung cảnh tự nhiên nhìn thấy từ cửa sổ.",
+    "mediaUrl": "/media/n4/lesson-27/27-3%20Reibun.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-033.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "山", "reading": "やま" }, { "text": "がはっきり" }, { "text": "見", "reading": "み" }, { "text": "えます。" }],
+        "plain": "山がはっきり見えます。",
+        "vi": "Có thể nhìn thấy ngọn núi rất rõ."
+      },
+      {
+        "jp": [{ "text": "鳥", "reading": "とり" }, { "text": "の" }, { "text": "声", "reading": "こえ" }, { "text": "が" }, { "text": "聞", "reading": "き" }, { "text": "こえますね。" }],
+        "plain": "鳥の声が聞こえますね。",
+        "vi": "Nghe thấy tiếng chim hót nhỉ."
+      }
+    ]
+  },
+  {
+    "id": "g27-3",
+    "lessonId": 27,
+    "pattern": "N が できます",
+    "titleVi": "Hoàn thành, được xây mới hoặc làm xong",
+    "structure": "Địa điểm に + N が できました / できます",
+    "explanationVi": "Ngoài nghĩa \"biết làm / có thể làm\", 「できます」 còn mang nghĩa \"được xây dựng, hình thành, hoàn thành xong (món ăn, sửa chữa, công trình)\".",
+    "noteVi": "Ví dụ: 修理がすぐできます (sửa xong ngay), 駅の前にスーパーができました (mới có siêu thị trước ga).",
+    "mediaUrl": "/media/n4/lesson-27/27-3%20Reibun.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-033.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "駅", "reading": "えき" }, { "text": "の" }, { "text": "前", "reading": "まえ" }, { "text": "に" }, { "text": "大", "reading": "おお" }, { "text": "きいスーパーができました。" }],
+        "plain": "駅の前に大きいスーパーができました。",
+        "vi": "Trước cửa ga mới mọc lên một siêu thị lớn."
+      },
+      {
+        "jp": [{ "text": "法隆寺", "reading": "ほうりゅうじ" }, { "text": "はいつできましたか。― 607" }, { "text": "年", "reading": "ねん" }, { "text": "にできました。" }],
+        "plain": "法隆寺はいつできましたか。― 607年にできました。",
+        "vi": "Chùa Horyuji được xây khi nào? — Được xây vào năm 607."
+      }
+    ]
+  },
+  {
+    "id": "g27-4",
+    "lessonId": 27,
+    "pattern": "N しか + Động từ phủ định",
+    "titleVi": "Chỉ có… (nhấn mạnh mức ít ỏi)",
+    "structure": "Danh từ / Số lượng từ + しか + V-ません / ませんでした",
+    "explanationVi": "Mang nghĩa \"chỉ…\" nhưng luôn đi kèm động từ phủ định và thể hiện sắc thái số lượng/mức độ ít hơn mong đợi.",
+    "noteVi": "Khác với 「だけ」 có thể đi với khẳng định; 「しか」 bắt buộc đi với phủ định.",
+    "mediaUrl": "/media/n4/lesson-27/27-18%20B6.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-035.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "わたしの" }, { "text": "会社", "reading": "かいしゃ" }, { "text": "は1" }, { "text": "週間", "reading": "しゅうかん" }, { "text": "しか" }, { "text": "休", "reading": "やす" }, { "text": "めません。" }],
+        "plain": "わたしの会社は1週間しか休めません。",
+        "vi": "Công ty tôi chỉ được nghỉ có 1 tuần thôi."
+      },
+      {
+        "jp": [{ "text": "わたしはひらがなしかわかりません。" }],
+        "plain": "わたしはひらがなしかわかりません。",
+        "vi": "Tôi chỉ biết mỗi chữ Hiragana thôi."
+      }
+    ]
+  },
+  {
+    "id": "g27-5",
+    "lessonId": 27,
+    "pattern": "〜は…が、〜は…",
+    "titleVi": "Dùng trợ từ 「は」 để đối chiếu hai vế",
+    "structure": "A は … が、B は …（phủ định）",
+    "explanationVi": "Dùng 「は」 thay cho 「が」 hoặc 「を」 khi muốn đặt hai đối tượng cạnh nhau để so sánh, đối chiếu.",
+    "noteVi": "Ví dụ trong sách: 小さい鳥や魚は飼えますが、犬や猫は飼えません.",
+    "mediaUrl": "/media/n4/lesson-27/27-19%20B7.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-035.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "小", "reading": "ちい" }, { "text": "さい" }, { "text": "鳥", "reading": "とり" }, { "text": "や" }, { "text": "魚", "reading": "さかな" }, { "text": "は" }, { "text": "飼", "reading": "か" }, { "text": "えますが、" }, { "text": "犬", "reading": "いぬ" }, { "text": "や" }, { "text": "猫", "reading": "ねこ" }, { "text": "は" }, { "text": "飼", "reading": "か" }, { "text": "えません。" }],
+        "plain": "小さい鳥や魚は飼えますが、犬や猫は飼えません。",
+        "vi": "Chim nhỏ hay cá thì nuôi được, nhưng chó hay mèo thì không nuôi được."
+      }
+    ]
+  },
+  {
+    "id": "g28-1",
+    "lessonId": 28,
+    "pattern": "V1-ます（bỏ ます）+ ながら V2",
+    "titleVi": "Vừa làm V1 vừa làm V2 (hai hành động song song)",
+    "structure": "Động từ 1 (thể ます bỏ ます) + ながら + Động từ 2",
+    "explanationVi": "Diễn tả cùng một chủ thể thực hiện hai hành động đồng thời. Hành động V2 đứng sau luôn là hành động chính.",
+    "noteVi": "Cũng dùng để nói hai công việc/hoạt động diễn ra song song trong một giai đoạn dài: 働きながら大学で勉強しています.",
+    "mediaUrl": "/media/n4/lesson-28/28-2%20Bunkei.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-041.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "音楽", "reading": "おんがく" }, { "text": "を" }, { "text": "聞", "reading": "き" }, { "text": "きながら" }, { "text": "食事", "reading": "しょくじ" }, { "text": "します。" }],
+        "plain": "音楽を聞きながら食事します。",
+        "vi": "Tôi vừa nghe nhạc vừa dùng bữa."
+      },
+      {
+        "jp": [{ "text": "彼", "reading": "かれ" }, { "text": "は" }, { "text": "働", "reading": "はたら" }, { "text": "きながら" }, { "text": "大学", "reading": "だいがく" }, { "text": "で" }, { "text": "勉強", "reading": "べんきょう" }, { "text": "しています。" }],
+        "plain": "彼は働きながら大学で勉強しています。",
+        "vi": "Anh ấy vừa đi làm vừa học ở đại học."
+      }
+    ]
+  },
+  {
+    "id": "g28-2",
+    "lessonId": 28,
+    "pattern": "〜ています（習慣）",
+    "titleVi": "Diễn tả thói quen lặp lại đều đặn",
+    "structure": "Từ chỉ tần suất (毎朝 / いつも / 休みの日は) + V-ています",
+    "explanationVi": "Dùng thể 〜ています để diễn tả một hành động được duy trì đều đặn như thói quen hằng ngày. Quá khứ của thói quen dùng 「〜ていました」.",
+    "noteVi": "Ví dụ: 毎朝ジョギングをしています (Sáng nào tôi cũng chạy bộ).",
+    "mediaUrl": "/media/n4/lesson-28/28-2%20Bunkei.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-041.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "毎朝", "reading": "まいあさ" }, { "text": "ジョギングをしています。" }],
+        "plain": "毎朝ジョギングをしています。",
+        "vi": "Mỗi sáng tôi đều chạy bộ."
+      },
+      {
+        "jp": [{ "text": "休", "reading": "やす" }, { "text": "みの" }, { "text": "日", "reading": "ひ" }, { "text": "はたいてい" }, { "text": "絵", "reading": "え" }, { "text": "をかいています。" }],
+        "plain": "休みの日はたいてい絵をかいています。",
+        "vi": "Ngày nghỉ tôi thường vẽ tranh."
+      }
+    ]
+  },
+  {
+    "id": "g28-3",
+    "lessonId": 28,
+    "pattern": "〜し、〜し、それに〜",
+    "titleVi": "Liệt kê nhiều lý do, ưu điểm hoặc đặc điểm cùng chiều",
+    "structure": "Thể thông thường（N・Na + だ）+ し、… し、（それに …）",
+    "explanationVi": "Liệt kê từ hai đặc điểm/lý do trở lên để dẫn tới một nhận xét hoặc quyết định. Dùng trợ từ 「も」 giúp nhấn mạnh các yếu tố cộng thêm.",
+    "noteVi": "Từ nối 「それに」 nghĩa là \"hơn nữa, thêm vào đó\". Trong câu hỏi lý do có thể kết thúc bằng 「〜し、〜ですから」.",
+    "mediaUrl": "/media/n4/lesson-28/28-3%20Reibun.mp3",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-041.pdf",
+    "examples": [
+      {
+        "jp": [{ "text": "地下鉄", "reading": "ちかてつ" }, { "text": "は" }, { "text": "速", "reading": "はや" }, { "text": "いし、" }, { "text": "安", "reading": "やす" }, { "text": "いし、" }, { "text": "地下鉄", "reading": "ちかてつ" }, { "text": "で" }, { "text": "行", "reading": "い" }, { "text": "きましょう。" }],
+        "plain": "地下鉄は速いし、安いし、地下鉄で行きましょう。",
+        "vi": "Tàu điện ngầm vừa nhanh lại vừa rẻ, chúng ta đi tàu điện ngầm nhé."
+      },
+      {
+        "jp": [{ "text": "ワット" }, { "text": "先生", "reading": "せんせい" }, { "text": "は" }, { "text": "熱心", "reading": "ねっしん" }, { "text": "だし、おもしろいし、それに" }, { "text": "経験", "reading": "けいけん" }, { "text": "もあります。" }],
+        "plain": "ワット先生は熱心だし、おもしろいし、それに経験もあります。",
+        "vi": "Thầy Watt vừa nhiệt tình, vừa thú vị, hơn nữa còn có kinh nghiệm."
+      }
+    ]
+  }
+]

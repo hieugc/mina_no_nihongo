@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ex26-1",
+    "number": 1,
+    "lessonId": 26,
+    "section": "Hyoujun Mondaishuu · Bài 26",
+    "prompt": [{ "text": "9" }, { "text": "時半", "reading": "じはん" }, { "text": "（　）" }, { "text": "新幹線", "reading": "しんかんせん" }, { "text": "（　）" }, { "text": "間", "reading": "ま" }, { "text": "に" }, { "text": "合", "reading": "あ" }, { "text": "いませんでした。" }],
+    "promptPlain": "9時半（　）新幹線（　）間に合いませんでした。",
+    "promptVi": "Chọn cặp trợ từ đúng (trích bài 1 mục 1 trang 1 sách Hyoujun N4).",
+    "options": [
+      { "id": "A", "text": "の / に" },
+      { "id": "B", "text": "に / で" },
+      { "id": "C", "text": "で / を" },
+      { "id": "D", "text": "の / へ" }
+    ],
+    "correctOption": "A",
+    "explanationVi": "Cụm danh từ 「9時半の新幹線」 dùng 「の」; động từ 「間に合います」 luôn đi với trợ từ 「に」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.5 / book p.1)"
+  },
+  {
+    "id": "ex26-2",
+    "number": 2,
+    "lessonId": 26,
+    "section": "Hyoujun Mondaishuu · Bài 26",
+    "prompt": [{ "text": "エアコンの" }, { "text": "調子", "reading": "ちょうし" }, { "text": "が" }, { "text": "悪", "reading": "わる" }, { "text": "いんですが、どこ（　）" }, { "text": "連絡", "reading": "れんらく" }, { "text": "したらいいですか。" }],
+    "promptPlain": "エアコンの調子が悪いんですが、どこ（　）連絡したらいいですか。",
+    "promptVi": "Chọn trợ từ đúng đi với 連絡します.",
+    "options": [
+      { "id": "A", "text": "を" },
+      { "id": "B", "text": "で" },
+      { "id": "C", "text": "に" },
+      { "id": "D", "text": "が" }
+    ],
+    "correctOption": "C",
+    "explanationVi": "Đối tượng liên lạc đi với trợ từ 「に」: 「どこに連絡したらいいですか」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.5 / book p.1)"
+  },
+  {
+    "id": "ex26-3",
+    "number": 3,
+    "lessonId": 26,
+    "section": "Hyoujun Mondaishuu · Bài 26",
+    "prompt": [{ "text": "たばこを" }, { "text": "吸", "reading": "す" }, { "text": "ってもいいですか。― すみません。ここは" }, { "text": "禁煙", "reading": "きんえん" }, { "text": "（　　）。" }],
+    "promptPlain": "たばこを吸ってもいいですか。― すみません。ここは禁煙（　　）。",
+    "promptVi": "Chọn dạng đúng của danh từ 「禁煙」 kết hợp với 〜んです.",
+    "options": [
+      { "id": "A", "text": "だんです" },
+      { "id": "B", "text": "なんです" },
+      { "id": "C", "text": "のです" },
+      { "id": "D", "text": "でんです" }
+    ],
+    "correctOption": "B",
+    "explanationVi": "Danh từ + んです ở thể khẳng định hiện tại phải thêm 「な」 → 「禁煙なんです」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.6 / book p.2)"
+  },
+  {
+    "id": "ex26-4",
+    "number": 4,
+    "lessonId": 26,
+    "section": "Hyoujun Mondaishuu · Bài 26",
+    "prompt": [{ "text": "相撲", "reading": "すもう" }, { "text": "を" }, { "text": "見", "reading": "み" }, { "text": "たいんですが、どこでチケットを（　　）。" }],
+    "promptPlain": "相撲を見たいんですが、どこでチケットを（　　）。",
+    "promptVi": "Chọn cách hỏi xin lời khuyên phù hợp.",
+    "options": [
+      { "id": "A", "text": "買っていいですか" },
+      { "id": "B", "text": "買いませんか" },
+      { "id": "C", "text": "買ってください" },
+      { "id": "D", "text": "買ったらいいですか" }
+    ],
+    "correctOption": "D",
+    "explanationVi": "Mẫu câu xin lời khuyên với từ để hỏi: 「どこでチケットを買ったらいいですか」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.6 / book p.2)"
+  },
+  {
+    "id": "ex27-1",
+    "number": 5,
+    "lessonId": 27,
+    "section": "Hyoujun Mondaishuu · Bài 27",
+    "prompt": [{ "text": "2" }, { "text": "階", "reading": "かい" }, { "text": "の" }, { "text": "窓", "reading": "まど" }, { "text": "（　）お" }, { "text": "祭", "reading": "まつ" }, { "text": "りの" }, { "text": "花火", "reading": "はなび" }, { "text": "（　）" }, { "text": "見", "reading": "み" }, { "text": "えます。" }],
+    "promptPlain": "2階の窓（　）お祭りの花火（　）見えます。",
+    "promptVi": "Chọn cặp trợ từ đúng đi với 見えます (trích bài 4 mục 2 sách Hyoujun N4).",
+    "options": [
+      { "id": "A", "text": "で / を" },
+      { "id": "B", "text": "から / が" },
+      { "id": "C", "text": "に / が" },
+      { "id": "D", "text": "から / を" }
+    ],
+    "correctOption": "B",
+    "explanationVi": "Điểm nhìn dùng 「から」 và đối tượng tự nhiên nhìn thấy với 「見えます」 dùng 「が」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.8 / book p.4)"
+  },
+  {
+    "id": "ex27-2",
+    "number": 6,
+    "lessonId": 27,
+    "section": "Hyoujun Mondaishuu · Bài 27",
+    "prompt": [{ "text": "夜", "reading": "よる" }, { "text": "どのくらい" }, { "text": "勉強", "reading": "べんきょう" }, { "text": "しますか。― 30" }, { "text": "分", "reading": "ぷん" }, { "text": "ぐらいしか（　　）。" }],
+    "promptPlain": "夜どのくらい勉強しますか。― 30分ぐらいしか（　　）。",
+    "promptVi": "Chọn dạng động từ đúng đi với しか.",
+    "options": [
+      { "id": "A", "text": "勉強します" },
+      { "id": "B", "text": "勉強しました" },
+      { "id": "C", "text": "勉強しません" },
+      { "id": "D", "text": "勉強してもいいです" }
+    ],
+    "correctOption": "C",
+    "explanationVi": "「〜しか」 luôn kết hợp với động từ phủ định để nhấn mạnh số lượng ít.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.8 / book p.4)"
+  },
+  {
+    "id": "ex27-3",
+    "number": 7,
+    "lessonId": 27,
+    "section": "Hyoujun Mondaishuu · Bài 27",
+    "prompt": [{ "text": "自分", "reading": "じぶん" }, { "text": "で" }, { "text": "自転車", "reading": "じてんしゃ" }, { "text": "を" }, { "text": "修理", "reading": "しゅうり" }, { "text": "することができますか。" }],
+    "promptPlain": "自分で自転車を修理することができますか。",
+    "promptVi": "Chọn câu đồng nghĩa dùng thể khả năng.",
+    "options": [
+      { "id": "A", "text": "自分で自転車が修理できますか。" },
+      { "id": "B", "text": "自分で自転車を修理できますか。" },
+      { "id": "C", "text": "自分で自転車に修理られますか。" },
+      { "id": "D", "text": "自分で自転車が修理していますか。" }
+    ],
+    "correctOption": "A",
+    "explanationVi": "「修理することができます」 đổi sang thể khả năng là 「修理できます」, và trợ từ 「を」 đổi sang 「が」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.7 / book p.3)"
+  },
+  {
+    "id": "ex27-4",
+    "number": 8,
+    "lessonId": 27,
+    "section": "Hyoujun Mondaishuu · Bài 27",
+    "prompt": [{ "text": "時計", "reading": "とけい" }, { "text": "の" }, { "text": "修理", "reading": "しゅうり" }, { "text": "はいつできますか。― 3" }, { "text": "日後", "reading": "にちご" }, { "text": "（　）できます。" }],
+    "promptPlain": "時計の修理はいつできますか。― 3日後（　）できます。",
+    "promptVi": "Chọn trợ từ chỉ mốc thời điểm hoàn thành.",
+    "options": [
+      { "id": "A", "text": "を" },
+      { "id": "B", "text": "で" },
+      { "id": "C", "text": "が" },
+      { "id": "D", "text": "に" }
+    ],
+    "correctOption": "D",
+    "explanationVi": "Mốc thời điểm cụ thể khi việc sửa xong đi với trợ từ 「に」: 「3日後にできます」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.8 / book p.4)"
+  },
+  {
+    "id": "ex28-1",
+    "number": 9,
+    "lessonId": 28,
+    "section": "Hyoujun Mondaishuu · Bài 28",
+    "prompt": [{ "text": "ガムを（　　）ながら" }, { "text": "運転", "reading": "うんてん" }, { "text": "すると、あまり" }, { "text": "眠", "reading": "ねむ" }, { "text": "くなりません。" }],
+    "promptPlain": "ガムを（　　）ながら運転すると、あまり眠くなりません。",
+    "promptVi": "Chọn dạng đúng của động từ かみます đi với ながら.",
+    "options": [
+      { "id": "A", "text": "かみ" },
+      { "id": "B", "text": "かむ" },
+      { "id": "C", "text": "かんで" },
+      { "id": "D", "text": "かめ" }
+    ],
+    "correctOption": "A",
+    "explanationVi": "Cấu trúc song song luôn dùng V-ます (bỏ ます) + ながら → 「かみながら」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.9 / book p.5)"
+  },
+  {
+    "id": "ex28-2",
+    "number": 10,
+    "lessonId": 28,
+    "section": "Hyoujun Mondaishuu · Bài 28",
+    "prompt": [{ "text": "車", "reading": "くるま" }, { "text": "の" }, { "text": "運転", "reading": "うんてん" }, { "text": "も（　　）し、" }, { "text": "力", "reading": "ちから" }, { "text": "もあるし、" }, { "text": "弟", "reading": "おとうと" }, { "text": "に" }, { "text": "引", "reading": "ひ" }, { "text": "っ" }, { "text": "越", "reading": "こ" }, { "text": "しを" }, { "text": "手伝", "reading": "てつだ" }, { "text": "ってもらいます。" }],
+    "promptPlain": "車の運転も（　　）し、力もあるし、弟に引っ越しを手伝ってもらいます。",
+    "promptVi": "Chọn dạng thể thông thường phù hợp trước 「し」.",
+    "options": [
+      { "id": "A", "text": "できます" },
+      { "id": "B", "text": "できて" },
+      { "id": "C", "text": "できる" },
+      { "id": "D", "text": "できたの" }
+    ],
+    "correctOption": "C",
+    "explanationVi": "Trước 「し」 dùng thể thông thường (plain form) → 「できるし」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.9 / book p.5)"
+  },
+  {
+    "id": "ex28-3",
+    "number": 11,
+    "lessonId": 28,
+    "section": "Hyoujun Mondaishuu · Bài 28",
+    "prompt": [{ "text": "このコートは" }, { "text": "形", "reading": "かたち" }, { "text": "もいいし、" }, { "text": "色", "reading": "いろ" }, { "text": "もきれいだし、（　　）サイズもちょうどいいですね。" }],
+    "promptPlain": "このコートは形もいいし、色もきれいだし、（　　）サイズもちょうどいいですね。",
+    "promptVi": "Chọn từ nối đúng giữa 「それに」 và 「それで」.",
+    "options": [
+      { "id": "A", "text": "それで" },
+      { "id": "B", "text": "それに" },
+      { "id": "C", "text": "しかし" },
+      { "id": "D", "text": "だから" }
+    ],
+    "correctOption": "B",
+    "explanationVi": "「それに」 dùng để liệt kê bổ sung thêm một ưu điểm cùng chiều (\"hơn nữa\"). 「それで」 dùng để nêu kết quả (\"vì vậy\").",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.10 / book p.6)"
+  },
+  {
+    "id": "ex28-4",
+    "number": 12,
+    "lessonId": 28,
+    "section": "Hyoujun Mondaishuu · Bài 28",
+    "prompt": [{ "text": "パンはいつも" }, { "text": "駅", "reading": "えき" }, { "text": "の" }, { "text": "前", "reading": "まえ" }, { "text": "のパン" }, { "text": "屋", "reading": "や" }, { "text": "で（　　）が、きのうはスーパーで" }, { "text": "買", "reading": "か" }, { "text": "いました。" }],
+    "promptPlain": "パンはいつも駅前のパン屋で（　　）が、きのうはスーパーで買いました。",
+    "promptVi": "Chọn dạng diễn đạt thói quen lặp lại.",
+    "options": [
+      { "id": "A", "text": "買います" },
+      { "id": "B", "text": "買いました" },
+      { "id": "C", "text": "買いたい" },
+      { "id": "D", "text": "買っています" }
+    ],
+    "correctOption": "D",
+    "explanationVi": "Trong Bài 28, 「いつも + V-ています」 dùng để nhấn mạnh thói quen hằng ngày: 「買っています」.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Sách Bài tập Hyoujun Mondaishuu.pdf (p.9 / book p.5)"
+  }
+]

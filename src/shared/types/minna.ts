@@ -23,7 +23,17 @@ export interface AudioTrack {
   lessonRef: string;
   durationSec: number;
   jpSpeech?: string;
+  mediaUrl?: string;
+  sourcePath?: string;
   level: JLPTLevel;
+}
+
+export interface MediaFileRef {
+  id: string;
+  label: string;
+  section: string;
+  mediaUrl: string;
+  sourcePath: string;
 }
 
 export interface LessonSummary {
@@ -40,6 +50,9 @@ export interface LessonSummary {
   kanjiCount: number;
   estimatedMin: number;
   lastStudied?: string;
+  ocrStatus?: 'seeded' | 'pending';
+  sourcePath?: string;
+  audioFiles?: MediaFileRef[];
 }
 
 export interface VocabItem {
@@ -57,6 +70,8 @@ export interface VocabItem {
   pitchPattern: number[];
   pitchDropIndex?: number;
   saved?: boolean;
+  mediaUrl?: string;
+  sourcePath?: string;
 }
 
 export interface GrammarPoint {
@@ -72,6 +87,8 @@ export interface GrammarPoint {
     plain: string;
     vi: string;
   }[];
+  mediaUrl?: string;
+  sourcePath?: string;
 }
 
 export interface KanjiDetail {
@@ -92,6 +109,8 @@ export interface KanjiDetail {
     reading: string;
     meaningVi: string;
   }[];
+  lessonId?: number;
+  sourcePath?: string;
 }
 
 export interface ListeningTrack {
@@ -121,6 +140,19 @@ export interface KaiwaLine {
   vi: string;
 }
 
+export interface KaiwaSeedLesson {
+  id: string;
+  lessonId: number;
+  level: JLPTLevel;
+  titleJp: string;
+  titleVi: string;
+  audioUrl?: string;
+  videoUrl?: string;
+  sourcePath: string;
+  lines: KaiwaLine[];
+  quiz: QuizQuestion[];
+}
+
 export interface QuizOption {
   id: 'A' | 'B' | 'C' | 'D';
   text: string;
@@ -131,6 +163,7 @@ export interface QuizQuestion {
   id: string;
   number: number;
   section: string;
+  lessonId?: number;
   prompt: RubySegment[];
   promptPlain: string;
   promptVi?: string;
@@ -138,6 +171,7 @@ export interface QuizQuestion {
   correctOption: 'A' | 'B' | 'C' | 'D';
   explanationVi: string;
   evidenceId?: string;
+  sourcePath?: string;
 }
 
 export interface ReadingWordHint {
@@ -153,6 +187,19 @@ export interface ReadingParagraph {
   segments: (RubySegment & { hintId?: string; evidenceKey?: string })[];
   plainText: string;
   translationVi: string;
+}
+
+export interface ReadingSeedLesson {
+  id: string;
+  lessonId: number;
+  level: JLPTLevel;
+  titleJp: string;
+  titleVi: string;
+  sourceBook: string;
+  sourcePath: string;
+  hints: Record<string, ReadingWordHint>;
+  paragraphs: ReadingParagraph[];
+  questions: QuizQuestion[];
 }
 
 export interface ConjugationItem {

@@ -1,3 +1,4 @@
+import { getSeededLesson } from '../../../shared/data/seedLoader';
 import { AudioTrack, GrammarPoint, LessonSummary, VocabItem } from '../../../shared/types/minna';
 
 export const GLOBAL_AUDIO_TRACKS: AudioTrack[] = [
@@ -30,7 +31,7 @@ export const GLOBAL_AUDIO_TRACKS: AudioTrack[] = [
   },
 ];
 
-export const LESSONS_CATALOG: LessonSummary[] = [
+const BASE_LESSONS_CATALOG: LessonSummary[] = [
   {
     id: 23,
     level: 'N5',
@@ -163,6 +164,11 @@ export const LESSONS_CATALOG: LessonSummary[] = [
     estimatedMin: 55,
   },
 ];
+
+export const LESSONS_CATALOG: LessonSummary[] = BASE_LESSONS_CATALOG.map((item) => {
+  const seeded = getSeededLesson(item.id);
+  return seeded ? { ...item, ...seeded } : item;
+});
 
 export const LESSON_26_VOCAB: VocabItem[] = [
   {

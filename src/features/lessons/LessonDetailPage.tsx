@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   ArrowRight,
   Bookmark,
@@ -11,6 +11,13 @@ import {
 } from 'lucide-react';
 import { useAppPreferences } from '../../app/providers/AppPreferencesProvider';
 import { useAudioPlayer } from '../../app/providers/AudioProvider';
+import {
+  getSeededGrammar,
+  getSeededKanji,
+  getSeededLesson,
+  getSeededVocab,
+  SEEDED_LESSON_IDS,
+} from '../../shared/data/seedLoader';
 import { PitchAccentSvg } from '../../shared/ui/PitchAccentSvg';
 import { RubyText } from '../../shared/ui/RubyText';
 import { SectionCard } from '../../shared/ui/SectionCard';
@@ -21,12 +28,32 @@ type LessonTab = 'main' | 'grammar' | 'vocab' | 'kanji';
 
 export function LessonDetailPage() {
   const { showFurigana, navigate } = useAppPreferences();
+  const [selectedLessonId, setSelectedLessonId] = useState<number>(26);
   const [activeTab, setActiveTab] = useState<LessonTab>('main');
   const [showMeanings, setShowMeanings] = useState(true);
-  const [savedIds, setSavedIds] = useState<string[]>(() =>
-    LESSON_26_VOCAB.filter((v) => v.saved).map((v) => v.id)
-  );
+  const [savedIds, setSavedIds] = useState<string[]>(() => [
+    ...getSeededVocab(26).filter((v) => v.saved).map((v) => v.id),
+    ...getSeededVocab(27).filter((v) => v.saved).map((v) => v.id),
+    ...getSeededVocab(28).filter((v) => v.saved).map((v) => v.id),
+  ]);
   const audio = useAudioPlayer();
+
+  const lessonMeta = getSeededLesson(selectedLessonId);
+  const grammarList = getSeededGrammar(selectedLessonId).length > 0
+    ? getSeededGrammar(selectedLessonId)
+    : LESSON_26_GRAMMAR;
+  const vocabList = getSeededVocab(selectedLessonId).length > 0
+    ? getSeededVocab(selectedLessonId)
+    : LESSON_26_VOCAB;
+  const kanjiList = getSeededKanji(selectedLessonId).length > 0
+    ? getSeededKanji(selectedLessonId)
+    : KANJI_N4_LIST;
+  const audioFiles = lessonMeta?.audioFiles ?? [];
+  const sampleVocab = vocabList[0];
+
+  useEffect(() => {
+    setActiveTab('main');
+  }, [selectedLessonId]);
 
   const toggleSave = (id: string) => {
     setSavedIds((prev) => (prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]));
@@ -36,33 +63,65 @@ export function LessonDetailPage() {
     <div className="grid grid-cols-1 gap-8 xl:grid-cols-12">
       <div className="flex flex-col gap-6 xl:col-span-8">
         <SectionCard className="p-6">
+          <div className="mb-4 flex flex-wrap items-center gap-2 border-b border-[var(--border-hairline)] pb-3">
+            {SEEDED_LESSON_IDS.map((id) => (
+              <button
+                key={id}
+                onClick={() => setSelectedLessonId(id)}
+                className={`whitespace-nowrap rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  selectedLessonId === id
+                    ? 'border-[#AD0A25] bg-[#AD0A25] text-white'
+                    : 'border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-secondary)] hover:border-[#AD0A25]/40 hover:text-[var(--text-primary)]'
+                }`}
+              >
+                Bài {id} · N4
+              </button>
+            ))}
+          </div>
+
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
               <p className="font-mono text-xs font-semibold tabular-nums text-[#AD0A25] dark:text-[#F49AA9]">
-                N4 · Minna no Nihongo II · Bài 26
+                N4 · Minna no Nihongo II · Bài {selectedLessonId}
               </p>
               <h1 className="mt-1.5 text-2xl font-bold tracking-tight text-[var(--text-primary)]">
-                Giải thích lý do với 〜んです & nhờ vả lịch sự
+                {lessonMeta?.titleVi ?? 'Giải thích lý do với 〜んです & nhờ vả lịch sự'}
               </h1>
               <p className="mt-1 text-sm text-[var(--text-secondary)]">
-                第26課 · Nắm vững cấu trúc giải thích bối cảnh, xin lời khuyên và 8 từ vựng cốt lõi kèm trọng âm.
+                {lessonMeta?.titleJp ?? '第26課'} · {vocabList.length} từ vựng, {grammarList.length} mẫu ngữ pháp và {kanjiList.length} Kanji từ sách gốc.
               </p>
             </div>
             <button
-              onClick={() => audio.selectTrack('track-b26-vocab', true)}
+              onClick={() => {
+                const kotoba = audioFiles.find((f) => f.id.endsWith('-kotoba'));
+                if (kotoba) {
+                  audio.playMediaTrack({
+                    id: `seed-${kotoba.id}`,
+                    title: `Bài ${selectedLessonId} · ${kotoba.label}`,
+                    subtitle: `Audio gốc Minna no Nihongo II · ${kotoba.section}`,
+                    lessonRef: `Bài ${selectedLessonId}`,
+                    durationSec: 120,
+                    mediaUrl: kotoba.mediaUrl,
+                    sourcePath: kotoba.sourcePath,
+                    level: 'N4',
+                  });
+                } else {
+                  audio.selectTrack('track-b26-vocab', true);
+                }
+              }}
               className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg bg-[#AD0A25] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#8E081E]"
             >
               <Headphones className="h-3.5 w-3.5" />
-              <span>Phát audio bài học</span>
+              <span>Phát audio Bài {selectedLessonId}</span>
             </button>
           </div>
 
           <div className="mt-6 flex flex-wrap items-center gap-1 border-b border-[var(--border-hairline)]">
             {[
               { id: 'main' as const, label: 'Quyển chính' },
-              { id: 'grammar' as const, label: 'Ngữ pháp (3)' },
-              { id: 'vocab' as const, label: `Từ vựng (${LESSON_26_VOCAB.length})` },
-              { id: 'kanji' as const, label: `Kanji liên quan (${KANJI_N4_LIST.length})` },
+              { id: 'grammar' as const, label: `Ngữ pháp (${grammarList.length})` },
+              { id: 'vocab' as const, label: `Từ vựng (${vocabList.length})` },
+              { id: 'kanji' as const, label: `Kanji liên quan (${kanjiList.length})` },
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -82,7 +141,7 @@ export function LessonDetailPage() {
         {(activeTab === 'main' || activeTab === 'grammar') && (
           <section className="flex flex-col gap-4">
             <h2 className="text-base font-bold text-[var(--text-primary)]">Ngữ pháp trọng tâm (文法)</h2>
-            {LESSON_26_GRAMMAR.map((gp, idx) => (
+            {grammarList.map((gp, idx) => (
               <SectionCard key={gp.id} className="p-6">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="text-lg font-bold text-[var(--text-primary)]">
@@ -124,9 +183,9 @@ export function LessonDetailPage() {
           <SectionCard>
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border-hairline)] px-6 py-4">
               <div>
-                <h2 className="text-base font-bold text-[var(--text-primary)]">Từ vựng Bài 26 (語彙)</h2>
+                <h2 className="text-base font-bold text-[var(--text-primary)]">Từ vựng Bài {selectedLessonId} (語彙)</h2>
                 <p className="text-xs text-[var(--text-muted)]">
-                  Bấm biểu tượng loa để nghe phát âm tiếng Nhật chuẩn qua giọng đọc trình duyệt
+                  Bấm biểu tượng loa để nghe phát âm tiếng Nhật hoặc chọn track MP3 gốc ở cột bên phải
                 </p>
               </div>
               <button
@@ -139,7 +198,7 @@ export function LessonDetailPage() {
             </div>
 
             <div className="divide-y divide-[var(--border-hairline)]">
-              {LESSON_26_VOCAB.map((v) => {
+              {vocabList.map((v) => {
                 const isSaved = savedIds.includes(v.id);
                 return (
                   <div
@@ -204,7 +263,7 @@ export function LessonDetailPage() {
 
         {activeTab === 'kanji' && (
           <section className="grid grid-cols-1 gap-4 md:grid-cols-3">
-            {KANJI_N4_LIST.map((kj) => (
+            {kanjiList.map((kj) => (
               <SectionCard key={kj.id} className="flex flex-col justify-between p-5">
                 <div>
                   <div className="flex items-start justify-between">
@@ -233,13 +292,48 @@ export function LessonDetailPage() {
       </div>
 
       <aside className="flex flex-col gap-6 xl:col-span-4">
+        {audioFiles.length > 0 && (
+          <SectionCard className="p-5">
+            <h2 className="text-sm font-bold text-[var(--text-primary)]">Audio gốc Bài {selectedLessonId} (MP3)</h2>
+            <p className="mt-1 text-xs text-[var(--text-muted)]">
+              Phát trực tiếp file nghe Minna no Nihongo II đã đồng bộ.
+            </p>
+            <div className="mt-3 flex flex-col gap-1.5">
+              {audioFiles.map((file) => (
+                <button
+                  key={file.id}
+                  onClick={() =>
+                    audio.playMediaTrack({
+                      id: `seed-${file.id}`,
+                      title: `Bài ${selectedLessonId} · ${file.label}`,
+                      subtitle: `Audio gốc Minna no Nihongo II · ${file.section}`,
+                      lessonRef: `Bài ${selectedLessonId}`,
+                      durationSec: 120,
+                      mediaUrl: file.mediaUrl,
+                      sourcePath: file.sourcePath,
+                      level: 'N4',
+                    })
+                  }
+                  className="flex items-center justify-between gap-2 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-canvas)] px-3 py-2 text-left text-xs font-medium text-[var(--text-primary)] transition-colors hover:border-[#AD0A25]/40"
+                >
+                  <span className="truncate">{file.label}</span>
+                  <Headphones className="h-3.5 w-3.5 shrink-0 text-[#AD0A25]" />
+                </button>
+              ))}
+            </div>
+          </SectionCard>
+        )}
+
         <SectionCard className="p-5">
           <h2 className="text-sm font-bold text-[var(--text-primary)]">Ghi chú trọng âm mẫu</h2>
           <p className="mt-1 text-xs text-[var(--text-muted)]">
-            Từ <strong className="text-[var(--text-primary)]">見ます (みます)</strong> — kiểu rơi giọng sau mora thứ 2.
+            Từ <strong className="text-[var(--text-primary)]">{sampleVocab.plainJp} ({sampleVocab.reading})</strong>
           </p>
           <div className="mt-4 flex justify-center rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)] p-4 text-[var(--text-primary)]">
-            <PitchAccentSvg moras={['み', 'ま', 'す']} pattern={[0, 1, 0]} />
+            <PitchAccentSvg
+              moras={sampleVocab.reading.split('').slice(0, sampleVocab.pitchPattern.length)}
+              pattern={sampleVocab.pitchPattern}
+            />
           </div>
         </SectionCard>
 
@@ -248,7 +342,7 @@ export function LessonDetailPage() {
           <div className="mt-3 flex flex-col gap-2">
             {[
               { route: 'listening' as const, icon: Headphones, color: 'text-[#AD0A25]', label: 'Nghe ForumFlash' },
-              { route: 'kaiwa' as const, icon: BookOpen, color: 'text-[#AD0A25]', label: 'Video Kaiwa Bài 26' },
+              { route: 'kaiwa' as const, icon: BookOpen, color: 'text-[#AD0A25]', label: `Hội thoại Kaiwa Bài ${selectedLessonId}` },
               { route: 'exercises' as const, icon: BookOpen, color: 'text-[#15803D]', label: 'Bài tập Hyoujun' },
             ].map((item) => {
               const Icon = item.icon;
@@ -270,7 +364,7 @@ export function LessonDetailPage() {
           <p className="mt-4 text-xs text-[var(--text-muted)]">
             Sổ tay cá nhân đã lưu{' '}
             <span className="font-mono font-semibold tabular-nums text-[var(--text-primary)]">{savedIds.length}</span>{' '}
-            từ từ Bài 26.
+            từ (Bài 26–28).
           </p>
         </SectionCard>
       </aside>

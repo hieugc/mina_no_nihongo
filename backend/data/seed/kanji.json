@@ -1,0 +1,258 @@
+[
+  {
+    "id": "kj-saga",
+    "lessonId": 26,
+    "char": "探",
+    "hanViet": "THÁM",
+    "meaningVi": "Tìm kiếm, dò tìm",
+    "onyomi": ["タン"],
+    "kunyomi": ["さが・す", "さぐ・る"],
+    "strokes": 11,
+    "radical": "扌 (Thủ - Tay)",
+    "level": "N4",
+    "tipVi": "Dùng tay (扌) đưa sâu xuống (冖 + 儿) cạnh gốc cây (木) để tìm kiếm đồ vật.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-030.pdf",
+    "strokePaths": [
+      { "d": "M18 32 H38", "label": "1", "x": 12, "y": 32 },
+      { "d": "M28 16 V82 L22 76", "label": "2", "x": 28, "y": 14 },
+      { "d": "M16 56 L38 44", "label": "3", "x": 12, "y": 58 },
+      { "d": "M46 20 V34", "label": "4", "x": 42, "y": 24 },
+      { "d": "M46 20 H84 V32", "label": "5", "x": 64, "y": 16 },
+      { "d": "M56 32 C54 42 50 48 46 52", "label": "6", "x": 48, "y": 42 },
+      { "d": "M70 30 V44 H84", "label": "7", "x": 74, "y": 36 },
+      { "d": "M46 60 H84", "label": "8", "x": 42, "y": 60 },
+      { "d": "M65 48 V86", "label": "9", "x": 68, "y": 54 },
+      { "d": "M64 60 L46 80", "label": "10", "x": 50, "y": 72 },
+      { "d": "M66 60 L86 80", "label": "11", "x": 78, "y": 72 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "探", "reading": "さが" }, { "text": "します" }], "plain": "探します", "reading": "さがします", "meaningVi": "Tìm kiếm" },
+      { "word": [{ "text": "探偵", "reading": "たんてい" }], "plain": "探偵", "reading": "たんてい", "meaningVi": "Thám tử" }
+    ]
+  },
+  {
+    "id": "kj-oku",
+    "lessonId": 26,
+    "char": "遅",
+    "hanViet": "TRÌ",
+    "meaningVi": "Chậm trễ, muộn",
+    "onyomi": ["チ"],
+    "kunyomi": ["おく・れる", "おそ・い"],
+    "strokes": 12,
+    "radical": "辶 (Sước - Đi bộ)",
+    "level": "N4",
+    "tipVi": "Bước đi (辶) chậm chạp như con cừu (羊) đứng sau mái hiên (尸).",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-025.pdf",
+    "strokePaths": [
+      { "d": "M42 18 H80 V32 H42", "label": "1", "x": 46, "y": 15 },
+      { "d": "M42 18 C42 46 38 64 34 72", "label": "2", "x": 36, "y": 42 },
+      { "d": "M52 40 H78", "label": "3", "x": 80, "y": 41 },
+      { "d": "M52 52 H78", "label": "4", "x": 80, "y": 53 },
+      { "d": "M48 64 H82", "label": "5", "x": 84, "y": 65 },
+      { "d": "M64 34 V74", "label": "6", "x": 66, "y": 46 },
+      { "d": "M18 22 L28 30", "label": "7", "x": 14, "y": 24 },
+      { "d": "M14 52 H28 L22 68 C40 82 60 84 88 82", "label": "8", "x": 10, "y": 54 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "遅", "reading": "おく" }, { "text": "れます" }], "plain": "遅れます", "reading": "おくれます", "meaningVi": "Đến muộn, bị trễ" },
+      { "word": [{ "text": "遅", "reading": "おそ" }, { "text": "い" }], "plain": "遅い", "reading": "おそい", "meaningVi": "Chậm, trễ" }
+    ]
+  },
+  {
+    "id": "kj-uta",
+    "lessonId": 26,
+    "char": "捨",
+    "hanViet": "XẢ",
+    "meaningVi": "Vứt bỏ, đổ (rác)",
+    "onyomi": ["シャ"],
+    "kunyomi": ["す・てる"],
+    "strokes": 11,
+    "radical": "扌 (Thủ - Tay)",
+    "level": "N4",
+    "tipVi": "Dùng tay (扌) bỏ đi những thứ không còn dùng ở nhà (舎).",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-026.pdf",
+    "strokePaths": [
+      { "d": "M16 32 H36", "label": "1", "x": 12, "y": 32 },
+      { "d": "M26 16 V82 L20 76", "label": "2", "x": 26, "y": 14 },
+      { "d": "M14 56 L36 44", "label": "3", "x": 10, "y": 58 },
+      { "d": "M64 16 L42 38", "label": "4", "x": 52, "y": 24 },
+      { "d": "M64 16 L86 38", "label": "5", "x": 74, "y": 24 },
+      { "d": "M48 44 H78", "label": "6", "x": 44, "y": 44 },
+      { "d": "M64 34 V58", "label": "7", "x": 66, "y": 40 },
+      { "d": "M42 58 H84", "label": "8", "x": 86, "y": 58 },
+      { "d": "M48 66 V84 H78 V66 Z", "label": "9", "x": 44, "y": 76 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "捨", "reading": "す" }, { "text": "てます" }], "plain": "捨てます", "reading": "すてます", "meaningVi": "Vứt bỏ" }
+    ]
+  },
+  {
+    "id": "kj-koe",
+    "lessonId": 27,
+    "char": "声",
+    "hanViet": "THANH",
+    "meaningVi": "Giọng nói, tiếng",
+    "onyomi": ["セイ", "ショウ"],
+    "kunyomi": ["こえ"],
+    "strokes": 7,
+    "radical": "士 (Sĩ)",
+    "level": "N4",
+    "tipVi": "Chữ Sĩ (士) ở trên, phần dưới như âm thanh phát ra rồi vọng lại.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-033.pdf",
+    "strokePaths": [
+      { "d": "M22 24 H78", "label": "1", "x": 16, "y": 24 },
+      { "d": "M50 12 V38", "label": "2", "x": 52, "y": 14 },
+      { "d": "M28 38 H72", "label": "3", "x": 22, "y": 38 },
+      { "d": "M26 50 H76 V68 H26", "label": "4", "x": 20, "y": 50 },
+      { "d": "M50 50 V68", "label": "5", "x": 52, "y": 58 },
+      { "d": "M26 68 C26 78 20 86 14 90", "label": "6", "x": 18, "y": 80 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "声", "reading": "こえ" }], "plain": "声", "reading": "こえ", "meaningVi": "Giọng nói, tiếng hót" },
+      { "word": [{ "text": "大声", "reading": "おおごえ" }], "plain": "大声", "reading": "おおごえ", "meaningVi": "Giọng lớn" }
+    ]
+  },
+  {
+    "id": "kj-tori",
+    "lessonId": 27,
+    "char": "鳥",
+    "hanViet": "ĐIỂU",
+    "meaningVi": "Con chim",
+    "onyomi": ["チョウ"],
+    "kunyomi": ["とり"],
+    "strokes": 11,
+    "radical": "鳥 (Điểu)",
+    "level": "N4",
+    "tipVi": "Chữ tượng hình chú chim có mào, mắt, thân, cánh và 4 nét chân bên dưới.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-033.pdf",
+    "strokePaths": [
+      { "d": "M46 12 L38 22", "label": "1", "x": 40, "y": 14 },
+      { "d": "M28 22 V66", "label": "2", "x": 22, "y": 36 },
+      { "d": "M28 22 H68 V46 H28", "label": "3", "x": 70, "y": 24 },
+      { "d": "M28 34 H68", "label": "4", "x": 70, "y": 35 },
+      { "d": "M28 56 H76", "label": "5", "x": 78, "y": 56 },
+      { "d": "M28 66 H82 L76 86 L66 82", "label": "6", "x": 84, "y": 66 },
+      { "d": "M20 76 L16 86", "label": "7", "x": 14, "y": 80 },
+      { "d": "M34 76 L34 86", "label": "8", "x": 30, "y": 82 },
+      { "d": "M48 76 L50 86", "label": "9", "x": 44, "y": 82 },
+      { "d": "M62 76 L64 84", "label": "10", "x": 58, "y": 82 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "小鳥", "reading": "ことり" }], "plain": "小鳥", "reading": "ことり", "meaningVi": "Chim nhỏ" },
+      { "word": [{ "text": "鳥", "reading": "とり" }, { "text": "の" }, { "text": "声", "reading": "こえ" }], "plain": "鳥の声", "reading": "とりのこえ", "meaningVi": "Tiếng chim" }
+    ]
+  },
+  {
+    "id": "kj-yume",
+    "lessonId": 27,
+    "char": "夢",
+    "hanViet": "MỘNG",
+    "meaningVi": "Giấc mơ, ước mơ",
+    "onyomi": ["ム"],
+    "kunyomi": ["ゆめ"],
+    "strokes": 13,
+    "radical": "夕 (Tịch - Chiều tối)",
+    "level": "N4",
+    "tipVi": "Mắt nằm ngang (罒) trong đêm tối (夕) — nhắm mắt mơ về tương lai.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-034.pdf",
+    "strokePaths": [
+      { "d": "M20 20 H80", "label": "1", "x": 14, "y": 20 },
+      { "d": "M36 12 V26", "label": "2", "x": 36, "y": 10 },
+      { "d": "M64 12 V26", "label": "3", "x": 64, "y": 10 },
+      { "d": "M26 32 H74 V46 H26 Z", "label": "4", "x": 20, "y": 36 },
+      { "d": "M42 32 V46", "label": "5", "x": 40, "y": 40 },
+      { "d": "M58 32 V46", "label": "6", "x": 56, "y": 40 },
+      { "d": "M20 54 H80", "label": "7", "x": 14, "y": 54 },
+      { "d": "M48 56 L30 74", "label": "8", "x": 36, "y": 64 },
+      { "d": "M44 64 H72 C68 78 52 86 30 90", "label": "9", "x": 74, "y": 66 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "夢", "reading": "ゆめ" }], "plain": "夢", "reading": "ゆめ", "meaningVi": "Ước mơ, giấc mơ" }
+    ]
+  },
+  {
+    "id": "kj-hatara",
+    "lessonId": 28,
+    "char": "働",
+    "hanViet": "ĐỘNG",
+    "meaningVi": "Làm việc",
+    "onyomi": ["ドウ"],
+    "kunyomi": ["はたら・く"],
+    "strokes": 13,
+    "radical": "亻 (Nhân đứng)",
+    "level": "N4",
+    "tipVi": "Người (亻) kết hợp với chuyển động (動): con người vận động tạo ra giá trị là làm việc.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-041.pdf",
+    "strokePaths": [
+      { "d": "M26 16 L14 48", "label": "1", "x": 18, "y": 24 },
+      { "d": "M22 36 V84", "label": "2", "x": 16, "y": 56 },
+      { "d": "M54 16 L34 22", "label": "3", "x": 46, "y": 14 },
+      { "d": "M32 30 H60", "label": "4", "x": 30, "y": 30 },
+      { "d": "M34 40 H58 V60 H34 Z", "label": "5", "x": 30, "y": 50 },
+      { "d": "M46 20 V74", "label": "6", "x": 48, "y": 48 },
+      { "d": "M32 76 L60 70", "label": "7", "x": 32, "y": 78 },
+      { "d": "M64 34 H86 C86 62 82 78 76 84 L68 78", "label": "8", "x": 88, "y": 36 },
+      { "d": "M74 18 C72 52 66 72 58 84", "label": "9", "x": 76, "y": 20 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "働", "reading": "はたら" }, { "text": "きます" }], "plain": "働きます", "reading": "はたらきます", "meaningVi": "Làm việc" },
+      { "word": [{ "text": "労働", "reading": "ろうどう" }], "plain": "労働", "reading": "ろうどう", "meaningVi": "Lao động" }
+    ]
+  },
+  {
+    "id": "kj-e",
+    "lessonId": 28,
+    "char": "絵",
+    "hanViet": "HỘI",
+    "meaningVi": "Bức tranh",
+    "onyomi": ["カイ", "エ"],
+    "kunyomi": ["—"],
+    "strokes": 12,
+    "radical": "糸 (Mịch - Sợi tơ)",
+    "level": "N4",
+    "tipVi": "Dùng nhiều sợi chỉ màu (糸) hội tụ lại (会) thành bức tranh thêu tuyệt đẹp.",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-041.pdf",
+    "strokePaths": [
+      { "d": "M28 16 L18 36 H34", "label": "1", "x": 16, "y": 24 },
+      { "d": "M36 26 L18 54 H38", "label": "2", "x": 14, "y": 46 },
+      { "d": "M28 54 V86", "label": "3", "x": 28, "y": 68 },
+      { "d": "M64 16 L42 42", "label": "4", "x": 52, "y": 24 },
+      { "d": "M64 16 L88 42", "label": "5", "x": 74, "y": 24 },
+      { "d": "M50 44 H78", "label": "6", "x": 46, "y": 44 },
+      { "d": "M44 58 H84", "label": "7", "x": 86, "y": 58 },
+      { "d": "M58 58 L46 80 H82", "label": "8", "x": 48, "y": 72 },
+      { "d": "M74 68 L84 82", "label": "9", "x": 78, "y": 74 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "絵", "reading": "え" }], "plain": "絵", "reading": "え", "meaningVi": "Tranh vẽ" },
+      { "word": [{ "text": "絵本", "reading": "えほん" }], "plain": "絵本", "reading": "えほん", "meaningVi": "Sách tranh" }
+    ]
+  },
+  {
+    "id": "kj-ne",
+    "lessonId": 28,
+    "char": "値",
+    "hanViet": "TRỊ",
+    "meaningVi": "Giá cả, giá trị",
+    "onyomi": ["チ"],
+    "kunyomi": ["ね", "あたい"],
+    "strokes": 10,
+    "radical": "亻 (Nhân đứng)",
+    "level": "N4",
+    "tipVi": "Người (亻) định giá thẳng thắn (直) → giá cả (値段).",
+    "sourcePath": "datasource-raw/N4-san-sang/N4 - Quyển chính (333 trang)/N4 - Quyển chính-041.pdf",
+    "strokePaths": [
+      { "d": "M28 16 L14 48", "label": "1", "x": 18, "y": 24 },
+      { "d": "M24 36 V86", "label": "2", "x": 18, "y": 58 },
+      { "d": "M42 26 H82", "label": "3", "x": 84, "y": 26 },
+      { "d": "M62 14 V38", "label": "4", "x": 64, "y": 14 },
+      { "d": "M48 38 H78 V72 H48 Z", "label": "5", "x": 42, "y": 50 },
+      { "d": "M48 50 H78", "label": "6", "x": 80, "y": 50 },
+      { "d": "M48 61 H78", "label": "7", "x": 80, "y": 61 },
+      { "d": "M38 38 V82 H86", "label": "8", "x": 34, "y": 82 }
+    ],
+    "compounds": [
+      { "word": [{ "text": "値段", "reading": "ねだん" }], "plain": "値段", "reading": "ねだん", "meaningVi": "Giá cả" }
+    ]
+  }
+]
