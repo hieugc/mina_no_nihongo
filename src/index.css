@@ -1,0 +1,155 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-washi: #FEF9F0;
+  --color-washi-subtle: #F7F1E5;
+  --color-washi-card: #FFFFFF;
+  --color-washi-border: #E3DFD7;
+  --color-torii: #AD0A25;
+  --color-torii-hover: #8E081E;
+  --color-torii-soft: #FBEAEC;
+  --color-sumi: #131C2B;
+  --color-sumi-muted: #4A5568;
+  --color-sumi-soft: #1E293B;
+  --color-matcha: #15803D;
+  --color-matcha-soft: #DCFCE7;
+  --color-streak: #FEF3C7;
+  --color-streak-ink: #92400E;
+  --color-error-ink: #BA1A1A;
+  --color-error-soft: #FEE2E2;
+  --color-sakura: #E79AB0;
+
+  --font-display: "Plus Jakarta Sans", "Be Vietnam Pro", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --font-sans: "Be Vietnam Pro", "Hiragino Sans", "Yu Gothic", "Meiryo", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #FEF9F0;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #F6EFE2;
+  --border-hairline: #E3DFD7;
+  --text-primary: #131C2B;
+  --text-secondary: #525B6B;
+  --text-muted: #6C7483;
+  --accent-primary: #AD0A25;
+  --accent-primary-hover: #8C071D;
+  --rail-bg: #131C2B;
+  --rail-border: #1F2A3E;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #0E1420;
+  --bg-elevated: #161F2E;
+  --bg-subtle: #1D283B;
+  --border-hairline: #28354B;
+  --text-primary: #F5F2EB;
+  --text-secondary: #C5CBD6;
+  --text-muted: #939EAD;
+  --accent-primary: #E04861;
+  --accent-primary-hover: #C8364F;
+  --rail-bg: #0A0F18;
+  --rail-border: #1A2436;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+/* Crisp Furigana styling */
+ruby {
+  ruby-align: center;
+  ruby-position: over;
+  line-height: 2.1;
+}
+
+rt {
+  font-family: var(--font-sans);
+  font-size: 0.62em;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  user-select: none;
+  line-height: 1.2;
+}
+
+.furigana-hidden rt {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 3D Flashcard flip for SRS */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(19, 28, 43, 0.16);
+  border-radius: 999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(245, 242, 235, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

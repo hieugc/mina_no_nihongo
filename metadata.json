@@ -1,0 +1,6 @@
+{
+  "name": "Minna Studio",
+  "description": "Nền tảng học tiếng Nhật N5–N4 theo giáo trình Minna no Nihongo với Furigana, luyện nghe từ vựng, Video Kaiwa, Kanji, Đọc hiểu, chia thể động từ và thi thử JLPT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
