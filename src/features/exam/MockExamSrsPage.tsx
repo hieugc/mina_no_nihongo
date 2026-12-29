@@ -235,6 +235,7 @@ export function MockExamSrsPage() {
                   const isAnswered = Boolean(examAnswers[q.number]);
                   const isFlag = flagged.includes(q.number);
                   const isRight = submitted && examAnswers[q.number] === q.correctOption;
+                  const isWrong = submitted && isAnswered && examAnswers[q.number] !== q.correctOption;
                   return (
                     <button
                       key={q.id}
@@ -242,10 +243,12 @@ export function MockExamSrsPage() {
                       className={`h-9 rounded-lg border font-mono text-xs font-semibold tabular-nums transition-colors ${
                         isCurrent
                           ? 'border-[#AD0A25] bg-[#AD0A25] text-white'
-                          : submitted && isRight
-                          ? 'border-[#15803D] bg-[#DCFCE7] text-[#14532D]'
+                          : isRight
+                          ? 'border-[#15803D] bg-[#DCFCE7] text-[#14532D] dark:bg-emerald-950/50 dark:text-emerald-200'
+                          : isWrong
+                          ? 'border-[#BA1A1A] bg-[#FEE2E2] text-[#7F1D1D] dark:bg-red-950/50 dark:text-red-200'
                           : isFlag
-                          ? 'border-amber-500 bg-[#FEF3C7] text-[#92400E]'
+                          ? 'border-amber-500 bg-[#FEF3C7] text-[#92400E] dark:bg-amber-950/50 dark:text-amber-200'
                           : isAnswered
                           ? 'border-[#131C2B]/40 bg-[#131C2B] text-white dark:bg-slate-700'
                           : 'border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-secondary)] hover:border-[#AD0A25]/40'
@@ -268,8 +271,8 @@ export function MockExamSrsPage() {
                   Nộp bài ngay
                 </button>
               ) : (
-                <div className="mt-5 rounded-lg border border-[#15803D]/40 bg-[#DCFCE7] p-4 text-center text-[#14532D]">
-                  <CheckCircle2 className="mx-auto h-5 w-5 text-[#15803D]" />
+                <div className="mt-5 rounded-lg border border-[#15803D]/40 bg-[#DCFCE7] p-4 text-center text-[#14532D] dark:bg-emerald-950/45 dark:text-emerald-200">
+                  <CheckCircle2 className="mx-auto h-5 w-5 text-[#15803D] dark:text-emerald-400" />
                   <p className="mt-1 font-mono text-xl font-bold tabular-nums">{scoreCount}/30 câu đúng</p>
                   <p className="text-xs">Ước tính: {Math.round((scoreCount / 30) * 180)}/180 điểm JLPT N4</p>
                 </div>
@@ -288,7 +291,19 @@ export function MockExamSrsPage() {
             </span>
           </div>
 
-          <button type="button" onClick={() => setFlipped((p) => !p)} className="perspective-1000 w-full text-left">
+          <div
+            role="button"
+            tabIndex={0}
+            aria-label="Lật thẻ ghi nhớ từ vựng"
+            onClick={() => setFlipped((p) => !p)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                setFlipped((p) => !p);
+              }
+            }}
+            className="perspective-1000 w-full cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#AD0A25]/60 rounded-2xl"
+          >
             <div
               className={`transform-style-3d relative min-h-[290px] w-full rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-elevated)] p-8 transition-transform duration-300 ${
                 flipped ? 'rotate-y-180' : ''
@@ -315,7 +330,7 @@ export function MockExamSrsPage() {
                 </div>
               </div>
             </div>
-          </button>
+          </div>
 
           <div className="flex items-center justify-center">
             <button

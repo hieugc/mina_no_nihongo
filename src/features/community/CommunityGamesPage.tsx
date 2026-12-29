@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Flame, Gamepad2, HeartHandshake, RotateCcw, Trophy } from 'lucide-react';
 import { useAppPreferences } from '../../app/providers/AppPreferencesProvider';
 import { SectionCard } from '../../shared/ui/SectionCard';
@@ -23,29 +23,47 @@ export function CommunityGamesPage() {
 
   const [selectedJp, setSelectedJp] = useState<string | null>(null);
   const [matchedIds, setMatchedIds] = useState<string[]>([]);
-  const [matchError, setMatchError] = useState(false);
+  const [wrongViId, setWrongViId] = useState<string | null>(null);
+  const [matchHint, setMatchHint] = useState('');
 
   const [sprintIdx, setSprintIdx] = useState(0);
   const [sprintScore, setSprintScore] = useState(0);
   const [sprintMsg, setSprintMsg] = useState('');
+  const [sprintLocked, setSprintLocked] = useState(false);
 
   const [builtTokens, setBuiltTokens] = useState<string[]>([]);
   const [orderStatus, setOrderStatus] = useState<'idle' | 'ok' | 'err'>('idle');
 
+  const timerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
+    };
+  }, []);
+
   const handleMatchVi = (id: string) => {
-    if (!selectedJp || matchedIds.includes(id)) return;
+    if (matchedIds.includes(id)) return;
+    if (!selectedJp) {
+      setMatchHint('Hãy chọn một từ tiếng Nhật ở cột trái trước.');
+      return;
+    }
+    setMatchHint('');
     if (selectedJp === id) {
       setMatchedIds((prev) => [...prev, id]);
       setSelectedJp(null);
-      setMatchError(false);
+      setWrongViId(null);
       gainXp(10);
     } else {
-      setMatchError(true);
-      setTimeout(() => setMatchError(false), 500);
+      setWrongViId(id);
+      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
+      timerRef.current = window.setTimeout(() => setWrongViId(null), 500);
     }
   };
 
   const handleSprintPick = (choice: string) => {
+    if (sprintLocked) return;
+    setSprintLocked(true);
     const q = SPRINT_QUESTIONS[sprintIdx];
     if (choice === q.answer) {
       setSprintScore((s) => s + 1);
@@ -54,9 +72,11 @@ export function CommunityGamesPage() {
     } else {
       setSprintMsg(`Chưa đúng — đáp án là "${q.answer}".`);
     }
-    setTimeout(() => {
+    if (timerRef.current !== null) window.clearTimeout(timerRef.current);
+    timerRef.current = window.setTimeout(() => {
       setSprintIdx((i) => (i + 1) % SPRINT_QUESTIONS.length);
       setSprintMsg('');
+      setSprintLocked(false);
     }, 800);
   };
 
@@ -112,11 +132,13 @@ export function CommunityGamesPage() {
           {gameTab === 'match' && (
             <div className="mt-6">
               <div className="mb-3 flex items-center justify-between text-xs text-[var(--text-muted)]">
-                <span>Chọn từ tiếng Nhật bên trái rồi ghép với nghĩa Việt tương ứng.</span>
+                <span>{matchHint || 'Chọn từ tiếng Nhật bên trái rồi ghép với nghĩa Việt tương ứng.'}</span>
                 <button
                   onClick={() => {
                     setMatchedIds([]);
                     setSelectedJp(null);
+                    setWrongViId(null);
+                    setMatchHint('');
                   }}
                   className="inline-flex items-center gap-1 font-medium text-[var(--text-secondary)] hover:text-[#AD0A25]"
                 >
@@ -133,7 +155,10 @@ export function CommunityGamesPage() {
                       <button
                         key={p.id}
                         disabled={matched}
-                        onClick={() => setSelectedJp(p.id)}
+                        onClick={() => {
+                          setSelectedJp(p.id);
+                          setMatchHint('');
+                        }}
                         className={`rounded-lg border px-4 py-3 text-left text-sm font-semibold transition-colors ${
                           matched
                             ? 'border-[#15803D]/40 bg-[#DCFCE7] text-[#14532D] opacity-70 dark:bg-emerald-950/40 dark:text-emerald-200'
@@ -151,6 +176,7 @@ export function CommunityGamesPage() {
                 <div className="flex flex-col gap-2">
                   {shuffledVi.map((p) => {
                     const matched = matchedIds.includes(p.id);
+                    const isWrong = wrongViId === p.id;
                     return (
                       <button
                         key={p.id}
@@ -159,8 +185,8 @@ export function CommunityGamesPage() {
                         className={`rounded-lg border px-4 py-3 text-left text-sm font-medium transition-colors ${
                           matched
                             ? 'border-[#15803D]/40 bg-[#DCFCE7] text-[#14532D] opacity-70 dark:bg-emerald-950/40 dark:text-emerald-200'
-                            : matchError
-                            ? 'border-[#BA1A1A] bg-[#FEE2E2]/60 text-[var(--text-primary)]'
+                            : isWrong
+                            ? 'border-[#BA1A1A] bg-[#FEE2E2] text-[#7F1D1D] dark:bg-red-950/50 dark:text-red-200'
                             : 'border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] hover:border-[#AD0A25]/40'
                         }`}
                       >

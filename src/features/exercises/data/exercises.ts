@@ -38,12 +38,12 @@ export const HYOUJUN_EXERCISES: QuizQuestion[] = [
     promptPlain: 'パソコンの調子が悪いんですが、ちょっと見て（　　）。',
     promptVi: 'Chọn mẫu nhờ vả lịch sự phù hợp nhất.',
     options: [
-      { id: 'A', text: 'いただけませんか' },
-      { id: 'B', text: 'いいですか' },
-      { id: 'C', text: 'いますか' },
+      { id: 'A', text: 'いいですか' },
+      { id: 'B', text: 'いますか' },
+      { id: 'C', text: 'いただけませんか' },
       { id: 'D', text: 'はいけませんか' },
     ],
-    correctOption: 'A',
+    correctOption: 'C',
     explanationVi: '「V-ていただけませんか」 là mẫu câu nhờ vả lịch sự trọng tâm của Bài 26.',
   },
   {
@@ -63,12 +63,12 @@ export const HYOUJUN_EXERCISES: QuizQuestion[] = [
     promptPlain: '日本語のレポートを書いたんですが、いつ出したら（　　）ですか。',
     promptVi: 'Chọn từ hoàn thiện câu xin lời khuyên.',
     options: [
-      { id: 'A', text: 'いい' },
-      { id: 'B', text: 'よく' },
+      { id: 'A', text: 'よく' },
+      { id: 'B', text: 'いい' },
       { id: 'C', text: 'だめ' },
       { id: 'D', text: 'ある' },
     ],
-    correctOption: 'A',
+    correctOption: 'B',
     explanationVi: 'Cấu trúc xin lời khuyên chuẩn: 「Từ hỏi + V-たら + いいですか」.',
   },
   {
@@ -88,13 +88,13 @@ export const HYOUJUN_EXERCISES: QuizQuestion[] = [
     promptPlain: '今日は日曜日（　　）ですから、学校は休みです。',
     promptVi: 'Chọn trợ từ/biến đổi đúng với danh từ + んです.',
     options: [
-      { id: 'A', text: 'な' },
-      { id: 'B', text: 'だ' },
-      { id: 'C', text: 'の' },
-      { id: 'D', text: 'に' },
+      { id: 'A', text: 'だ' },
+      { id: 'B', text: 'の' },
+      { id: 'C', text: 'に' },
+      { id: 'D', text: 'な' },
     ],
-    correctOption: 'A',
-    explanationVi: 'Danh từ và tính từ đuôi な đi với 「〜んです」 phải thêm 「な」: 日曜日なんです。',
+    correctOption: 'D',
+    explanationVi: 'Danh từ và tính từ đuôi な đi với 「〜んです」 phải thêm 「な」: 日曜日なんです.',
   },
 ];
 

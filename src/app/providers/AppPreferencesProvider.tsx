@@ -1,4 +1,5 @@
 import { createContext, ReactNode, useCallback, useContext, useEffect, useState } from 'react';
+import { stopSpeech } from '../../shared/lib/speech';
 import { PageRoute } from '../../shared/types/minna';
 
 interface AppPreferencesValue {
@@ -26,7 +27,11 @@ export function AppPreferencesProvider({ children }: { children: ReactNode }) {
     document.documentElement.classList.toggle('dark', isDark);
   }, [isDark]);
 
-  const navigate = useCallback((route: PageRoute) => setActiveRoute(route), []);
+  const navigate = useCallback((route: PageRoute) => {
+    stopSpeech();
+    setActiveRoute(route);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }, []);
   const toggleTheme = useCallback(() => setIsDark((prev) => !prev), []);
   const toggleFurigana = useCallback(() => setShowFurigana((prev) => !prev), []);
   const gainXp = useCallback((amount: number) => setXpTotal((prev) => prev + amount), []);

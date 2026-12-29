@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   Bookmark,
   BookmarkCheck,
@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useAppPreferences } from '../../app/providers/AppPreferencesProvider';
 import { useAudioPlayer } from '../../app/providers/AudioProvider';
+import { stopSpeech } from '../../shared/lib/speech';
 import { RubyText } from '../../shared/ui/RubyText';
 import { SectionCard } from '../../shared/ui/SectionCard';
 import { LISTENING_PLAYLIST } from './data/listening';
@@ -26,9 +27,25 @@ export function VocabListeningPage() {
   const [savedFolders, setSavedFolders] = useState<Record<string, string>>({ 'ls-1': 'Cần ôn gấp' });
   const [shadowingActive, setShadowingActive] = useState(false);
   const [showMeaning, setShowMeaning] = useState(true);
+  const popoverRef = useRef<HTMLDivElement>(null);
 
   const audio = useAudioPlayer();
   const track = LISTENING_PLAYLIST[selectedIndex];
+
+  useEffect(() => {
+    return () => stopSpeech();
+  }, []);
+
+  useEffect(() => {
+    if (!popoverOpen) return;
+    const onPointerDown = (e: MouseEvent) => {
+      if (popoverRef.current && !popoverRef.current.contains(e.target as Node)) {
+        setPopoverOpen(false);
+      }
+    };
+    window.addEventListener('mousedown', onPointerDown);
+    return () => window.removeEventListener('mousedown', onPointerDown);
+  }, [popoverOpen]);
 
   useEffect(() => {
     if (!isPlaying) return;
@@ -47,10 +64,15 @@ export function VocabListeningPage() {
   const handleTogglePlay = () => {
     const next = !isPlaying;
     setIsPlaying(next);
-    if (next) audio.playJapanesePhrase(`${track.plainJp}。${track.examplePlain}`);
+    if (next) {
+      audio.playJapanesePhrase(`${track.plainJp}。${track.examplePlain}`);
+    } else {
+      stopSpeech();
+    }
   };
 
   const handleSelectTrack = (idx: number) => {
+    stopSpeech();
     setSelectedIndex(idx);
     setActiveBar(0);
     setIsPlaying(false);
@@ -73,7 +95,7 @@ export function VocabListeningPage() {
               </h1>
             </div>
 
-            <div className="relative">
+            <div className="relative" ref={popoverRef}>
               <button
                 onClick={() => setPopoverOpen((prev) => !prev)}
                 className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border px-3 py-2 text-xs font-semibold transition-colors ${

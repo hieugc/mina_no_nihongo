@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import { LESSONS_CATALOG, LESSON_26_VOCAB } from '../../features/lessons/data/lessons';
 import { useAppPreferences } from '../providers/AppPreferencesProvider';
@@ -13,6 +13,18 @@ export function SearchModal({ open, onClose }: SearchModalProps) {
   const [searchQuery, setSearchQuery] = useState('');
   const { navigate } = useAppPreferences();
   const audio = useAudioPlayer();
+
+  useEffect(() => {
+    if (!open) {
+      setSearchQuery('');
+      return;
+    }
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [open, onClose]);
 
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();

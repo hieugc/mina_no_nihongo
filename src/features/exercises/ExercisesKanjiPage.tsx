@@ -11,7 +11,7 @@ export function ExercisesKanjiPage() {
   const { showFurigana } = useAppPreferences();
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>({});
   const [activeKanjiIdx, setActiveKanjiIdx] = useState(0);
-  const [strokeStep, setStrokeStep] = useState(9);
+  const [strokeStep, setStrokeStep] = useState(KANJI_N4_LIST[0].strokePaths.length);
 
   const audio = useAudioPlayer();
   const kanji = KANJI_N4_LIST[activeKanjiIdx];

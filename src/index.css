@@ -78,26 +78,27 @@
   }
 }
 
-/* Crisp Furigana styling */
-ruby {
-  ruby-align: center;
-  ruby-position: over;
-  line-height: 2.1;
-}
+@layer base {
+  ruby {
+    ruby-align: center;
+    ruby-position: over;
+    line-height: 2.1;
+  }
 
-rt {
-  font-family: var(--font-sans);
-  font-size: 0.62em;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  color: var(--text-muted);
-  user-select: none;
-  line-height: 1.2;
-}
+  rt {
+    font-family: var(--font-sans);
+    font-size: 0.62em;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--text-muted);
+    user-select: none;
+    line-height: 1.2;
+  }
 
-.furigana-hidden rt {
-  opacity: 0;
-  pointer-events: none;
+  .furigana-hidden rt {
+    opacity: 0;
+    pointer-events: none;
+  }
 }
 
 .text-balance {

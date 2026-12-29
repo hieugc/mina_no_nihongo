@@ -3,6 +3,7 @@ import { Languages, Pause, Play, Volume2 } from 'lucide-react';
 import { useAppPreferences } from '../../app/providers/AppPreferencesProvider';
 import { useAudioPlayer } from '../../app/providers/AudioProvider';
 import { formatSeconds } from '../../shared/lib/format';
+import { stopSpeech } from '../../shared/lib/speech';
 import { QuizOptionButton } from '../../shared/ui/QuizOptionButton';
 import { RubyText } from '../../shared/ui/RubyText';
 import { SectionCard } from '../../shared/ui/SectionCard';
@@ -24,6 +25,10 @@ export function VideoKaiwaPage() {
   const activeLine =
     KAIWA_DIALOGUE_LINES.find((line) => currentSec >= line.startSec && currentSec < line.endSec) ||
     KAIWA_DIALOGUE_LINES[0];
+
+  useEffect(() => {
+    return () => stopSpeech();
+  }, []);
 
   useEffect(() => {
     if (!isPlaying) return;
@@ -80,7 +85,11 @@ export function VideoKaiwaPage() {
                 onClick={() => {
                   const next = !isPlaying;
                   setIsPlaying(next);
-                  if (next) audio.playJapanesePhrase(activeLine.plainJp);
+                  if (next) {
+                    audio.playJapanesePhrase(activeLine.plainJp);
+                  } else {
+                    stopSpeech();
+                  }
                 }}
                 aria-label={isPlaying ? 'Tạm dừng video' : 'Phát video'}
                 className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#AD0A25] text-white hover:bg-[#8E081E]"

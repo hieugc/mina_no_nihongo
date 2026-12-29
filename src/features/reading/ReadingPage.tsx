@@ -3,6 +3,7 @@ import { BookOpen, Eye, EyeOff, Languages, Volume2 } from 'lucide-react';
 import { useAppPreferences } from '../../app/providers/AppPreferencesProvider';
 import { useAudioPlayer } from '../../app/providers/AudioProvider';
 import { QuizOptionButton } from '../../shared/ui/QuizOptionButton';
+import { RubyText } from '../../shared/ui/RubyText';
 import { SectionCard } from '../../shared/ui/SectionCard';
 import { READING_HINTS, READING_PARAGRAPHS, READING_QUESTIONS } from './data/reading';
 
@@ -181,7 +182,7 @@ export function ReadingPage() {
               return (
                 <div key={q.id} className="space-y-3 border-t border-[var(--border-hairline)] pt-4 first:border-t-0 first:pt-0">
                   <p className="text-sm font-semibold text-[var(--text-primary)]">
-                    Câu {q.number}: {q.promptPlain}
+                    Câu {q.number}: <RubyText segments={q.prompt} showFurigana={localFurigana} />
                   </p>
                   <p className="text-xs text-[var(--text-muted)]">{q.promptVi}</p>
 
